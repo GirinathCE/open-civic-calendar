@@ -1,0 +1,11 @@
+﻿{
+  "name": "open-civic-calendar-monorepo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:api": "tsx scripts/build-api.ts",
+    "build:feeds": "tsx scripts/build-feeds.ts",
+    "test": "vitest run",
+    "typecheck": "pnpm -r typecheck"
+  }
+}

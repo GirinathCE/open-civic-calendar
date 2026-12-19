@@ -1,0 +1,31 @@
+﻿name: Report a Wrong Date
+description: Flag an incorrect holiday date or missing official source.
+labels: ["data-correction"]
+body:
+  - type: input
+    id: region
+    attributes:
+      label: Region ID
+      placeholder: e.g., in-tn
+    validations:
+      required: true
+  - type: input
+    id: observance
+    attributes:
+      label: Observance name or ID
+      placeholder: e.g., in-tn-pongal
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be changed?
+    validations:
+      required: true
