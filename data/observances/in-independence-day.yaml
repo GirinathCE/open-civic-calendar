@@ -1,0 +1,15 @@
+﻿id: in-independence-day
+names:
+  en: Independence Day
+  ta: சுதந்திர தினம்
+category: public-holiday
+scope: national
+rule:
+  type: fixed
+  month: 8
+  day: 15
+status: confirmed
+sources:
+  - url: https://www.india.gov.in/
+    publisher: Government of India
+    retrieved_at: "2026-12-19"
