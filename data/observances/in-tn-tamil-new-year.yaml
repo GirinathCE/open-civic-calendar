@@ -1,0 +1,17 @@
+id: in-tn-tamil-new-year
+names:
+  en: Tamil New Year
+  ta: தமிழ் புத்தாண்டு
+category: public-holiday
+scope: state
+regions:
+  - in-tn
+rule:
+  type: fixed
+  month: 4
+  day: 14
+status: confirmed
+sources:
+  - url: https://www.tn.gov.in/
+    publisher: Government of Tamil Nadu
+    retrieved_at: "2026-12-20"

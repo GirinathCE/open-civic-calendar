@@ -1,0 +1,17 @@
+id: in-tn-may-day
+names:
+  en: May Day
+  ta: மே தினம்
+category: public-holiday
+scope: state
+regions:
+  - in-tn
+rule:
+  type: fixed
+  month: 5
+  day: 1
+status: confirmed
+sources:
+  - url: https://www.tn.gov.in/
+    publisher: Government of Tamil Nadu
+    retrieved_at: "2026-12-20"

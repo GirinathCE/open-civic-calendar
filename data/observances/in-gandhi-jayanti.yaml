@@ -1,0 +1,15 @@
+id: in-gandhi-jayanti
+names:
+  en: Gandhi Jayanti
+  ta: காந்தி ஜெயந்தி
+category: public-holiday
+scope: national
+rule:
+  type: fixed
+  month: 10
+  day: 2
+status: confirmed
+sources:
+  - url: https://www.india.gov.in/
+    publisher: Government of India
+    retrieved_at: "2026-12-20"

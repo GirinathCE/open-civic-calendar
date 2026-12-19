@@ -1,0 +1,17 @@
+id: in-tn-pongal
+names:
+  en: Pongal
+  ta: பொங்கல்
+category: public-holiday
+scope: state
+regions:
+  - in-tn
+rule:
+  type: fixed
+  month: 1
+  day: 14
+status: confirmed
+sources:
+  - url: https://www.tn.gov.in/
+    publisher: Government of Tamil Nadu
+    retrieved_at: "2026-12-20"
