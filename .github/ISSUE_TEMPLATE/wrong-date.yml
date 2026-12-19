@@ -1,4 +1,4 @@
-﻿name: Report a Wrong Date
+name: Report a Wrong Date
 description: Flag an incorrect holiday date or missing official source.
 labels: ["data-correction"]
 body:

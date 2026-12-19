@@ -1,4 +1,4 @@
-﻿export interface HolidaySource {
+export interface HolidaySource {
   url: string;
   publisher: string;
   retrieved_at: string;
