@@ -1,0 +1,16 @@
+id: in-tn-ambedkar-jayanti
+names:
+  en: Dr. B.R. Ambedkar Jayanti
+  ta: டாக்டர் அம்பேத்கர் பிறந்தநாள்
+category: public-holiday
+scope:
+  - in-tn
+rule:
+  type: fixed
+  month: 4
+  day: 14
+status: confirmed
+sources:
+  - url: https://www.tn.gov.in/
+    publisher: Government of Tamil Nadu
+    retrieved_at: "2026-12-20"

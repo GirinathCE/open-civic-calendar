@@ -1,0 +1,15 @@
+id: in-christmas
+names:
+  en: Christmas
+  ta: கிறிஸ்துமஸ்
+category: public-holiday
+scope: national
+rule:
+  type: fixed
+  month: 12
+  day: 25
+status: confirmed
+sources:
+  - url: https://www.india.gov.in/
+    publisher: Government of India
+    retrieved_at: "2026-12-20"

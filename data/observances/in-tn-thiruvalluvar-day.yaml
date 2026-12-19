@@ -1,0 +1,16 @@
+id: in-tn-thiruvalluvar-day
+names:
+  en: Thiruvalluvar Day
+  ta: திருவள்ளுவர் தினம்
+category: public-holiday
+scope:
+  - in-tn
+rule:
+  type: fixed
+  month: 1
+  day: 15
+status: confirmed
+sources:
+  - url: https://www.tn.gov.in/
+    publisher: Government of Tamil Nadu
+    retrieved_at: "2026-12-20"
