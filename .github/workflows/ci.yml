@@ -20,3 +20,4 @@ jobs:
       - run: pnpm install --no-frozen-lockfile
       - run: pnpm validate
       - run: pnpm test
+      - run: pnpm --filter @open-civic-calendar/sdk build
