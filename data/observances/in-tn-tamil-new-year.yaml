@@ -3,8 +3,7 @@ names:
   en: Tamil New Year
   ta: தமிழ் புத்தாண்டு
 category: public-holiday
-scope: state
-regions:
+scope:
   - in-tn
 rule:
   type: fixed
