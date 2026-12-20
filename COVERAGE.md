@@ -5,7 +5,7 @@ Counts below exclude the three inherited national dates per year. Zero means no 
 | Region | Code | 2026 local | 2027 local |
 |---|---|---:|---:|
 | Andaman and Nicobar Islands | in-an | 0 | 0 |
-| Andhra Pradesh | in-ap | 21 | 0 |
+| Andhra Pradesh | in-ap | 21 | 21 |
 | Arunachal Pradesh | in-ar | 1 | 0 |
 | Assam | in-as | 1 | 0 |
 | Bihar | in-br | 1 | 0 |
@@ -24,7 +24,7 @@ Counts below exclude the three inherited national dates per year. Zero means no 
 | Ladakh | in-la | 0 | 0 |
 | Lakshadweep | in-ld | 0 | 0 |
 | Maharashtra | in-mh | 1 | 0 |
-| Meghalaya | in-ml | 23 | 0 |
+| Meghalaya | in-ml | 23 | 20 |
 | Manipur | in-mn | 0 | 0 |
 | Madhya Pradesh | in-mp | 0 | 0 |
 | Mizoram | in-mz | 0 | 0 |
@@ -45,3 +45,5 @@ Counts below exclude the three inherited national dates per year. Zero means no 
 Goa counts use Annexure I public holidays. Delhi counts use the principal government schedule. Kerala uses the closed holiday table. Restricted and optional holidays are excluded from these additions. Moon-dependent entries are marked expected until confirmed. Consult amendments before making plans.
 
 Andhra Pradesh includes Sunday observances without substitute leave. Jammu and Kashmir includes Annexure A only, with Eid-ul-Azha split into two days. Meghalaya includes the corrected Bakrid date and three compensatory closures for government offices and revenue and magisterial courts. The 2027 compensating working Saturdays are not holidays.
+
+For 2027, Andhra Pradesh counts Independence Day and Milad-un-Nabi separately on 15 August. Meghalaya includes statewide general holidays only. District-specific holidays and optional leave are excluded.

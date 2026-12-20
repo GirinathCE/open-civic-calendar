@@ -41,6 +41,16 @@ for(const {id} of regions){
    }
    if(id==='in-ap')assert.equal(on('03-19')[0].names.ta,'உகாதி')
   }
+  if(y===2027 && ['in-ap','in-ml'].includes(id)){
+   const ap=id==='in-ap'
+   assert.equal(rows.localCount,ap?21:20)
+   assert.equal(new Set(rows.holidays.map(h=>h.observanceId)).size,rows.count)
+   const holi=rows.holidays.find(h=>h.observanceId===id+'-holi-2027')
+   assert.equal(holi?.date,ap?'2027-03-22':'2027-03-23')
+   assert.equal(rows.holidays.filter(h=>h.date==='2027-08-15').length,ap?2:1)
+   if(ap)assert.equal(rows.holidays.find(h=>h.observanceId==='in-ap-milad-2027')?.status,'expected')
+   else assert.equal(rows.holidays.filter(h=>h.date==='2027-06-22').length,0)
+  }
   all.push(...expected)
  }
  for(const c of ['','public-holiday','bank-holiday','restricted','regional','school','cultural']){

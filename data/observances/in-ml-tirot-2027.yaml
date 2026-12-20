@@ -1,0 +1,17 @@
+id: in-ml-tirot-2027
+names:
+  en: U Tirot Sing Memorial Day
+  ta: யூ திரோத் சிங் நினைவு நாள்
+category: regional
+scope:
+  - in-ml
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-07-17
+status: confirmed
+sources:
+  - url: https://meghalaya.gov.in/sites/default/files/holiday_files/GAA_87_2026_18.pdf#page=1
+    publisher: Government of Meghalaya
+    retrieved_at: 2026-12-20
+    note: GAA.87/2026/18, Annexure I. State offices, revenue and magisterial courts and educational institutions.

@@ -1,0 +1,17 @@
+id: in-ap-shiva-2027
+names:
+  en: Maha Shivaratri
+  ta: மகா சிவராத்திரி
+category: regional
+scope:
+  - in-ap
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-03-06
+status: confirmed
+sources:
+  - url: https://apgenco.gov.in/asset/docs/file1/fileupload_261204_ea9bf866d98db73eb0909fa9c1cc1b11.pdf
+    publisher: Government of Andhra Pradesh
+    retrieved_at: 2026-12-20
+    note: G.O.Rt.No.2231, 30 November 2026, Annexure I. Andhra Pradesh state government offices.
