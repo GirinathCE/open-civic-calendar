@@ -1,0 +1,17 @@
+id: in-hr-nanak-2026
+names:
+  en: Guru Nanak Dev Jayanti
+  ta: குருநானக் பிறந்த நாள்
+category: regional
+scope:
+  - in-hr
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-11-24
+status: confirmed
+sources:
+  - url: https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15689.pdf#page=1
+    publisher: Human Resources Department, Government of Haryana
+    retrieved_at: 2026-12-20
+    note: Schedule I, Haryana government public offices.

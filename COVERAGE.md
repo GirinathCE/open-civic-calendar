@@ -16,7 +16,7 @@ Counts below exclude the three inherited national dates per year. Zero means no 
 | Goa | in-ga | 15 | 15 |
 | Gujarat | in-gj | 0 | 0 |
 | Himachal Pradesh | in-hp | 0 | 0 |
-| Haryana | in-hr | 0 | 0 |
+| Haryana | in-hr | 18 | 17 |
 | Jharkhand | in-jh | 1 | 0 |
 | Jammu and Kashmir | in-jk | 26 | 0 |
 | Karnataka | in-ka | 0 | 0 |
@@ -47,3 +47,5 @@ Goa counts use Annexure I public holidays. Delhi counts use the principal govern
 Andhra Pradesh includes Sunday observances without substitute leave. Jammu and Kashmir includes Annexure A only, with Eid-ul-Azha split into two days. Meghalaya includes the corrected Bakrid date and three compensatory closures for government offices and revenue and magisterial courts. The 2027 compensating working Saturdays are not holidays.
 
 For 2027, Andhra Pradesh counts Independence Day and Milad-un-Nabi separately on 15 August. Meghalaya includes statewide general holidays only. District-specific holidays and optional leave are excluded.
+
+Haryana covers named Schedule I gazetted holidays for state offices, including the 2026 Bakrid amendment. Combined rows count once. Regular weekends, restricted leave and the list of excluded festivals are omitted. The three national observances still appear each year, including weekends.

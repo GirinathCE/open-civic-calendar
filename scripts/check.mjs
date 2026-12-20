@@ -51,6 +51,20 @@ for(const {id} of regions){
    if(ap)assert.equal(rows.holidays.find(h=>h.observanceId==='in-ap-milad-2027')?.status,'expected')
    else assert.equal(rows.holidays.filter(h=>h.date==='2027-06-22').length,0)
   }
+  if(id==='in-hr'){
+   assert.equal(rows.localCount,y===2026?18:17)
+   assert.equal(new Set(rows.holidays.map(h=>h.date)).size,rows.count)
+   const byDay = day=>rows.holidays.find(h=>h.date===y+'-'+day)
+   if(y===2026){
+    assert.equal(byDay('05-27'),undefined)
+    assert.equal(byDay('05-28').sources.length,2)
+    assert.equal(byDay('05-28').sources[0].url.includes('15990.pdf'),true)
+   }else{
+    assert.match(byDay('03-23').names.en,/Holi and Martyrs/)
+    assert.equal(byDay('11-01').names.en,'Haryana Day')
+    assert.equal(byDay('12-25'),undefined)
+   }
+  }
   all.push(...expected)
  }
  for(const c of ['','public-holiday','bank-holiday','restricted','regional','school','cultural']){

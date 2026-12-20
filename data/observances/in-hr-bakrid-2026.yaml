@@ -1,0 +1,21 @@
+id: in-hr-bakrid-2026
+names:
+  en: Bakrid
+  ta: பக்ரீத்
+category: regional
+scope:
+  - in-hr
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-05-28
+status: confirmed
+sources:
+  - url: https://csharyana.gov.in/WriteReadData/Notifications-%26-Orders/Human-Resources-I/15990.pdf#page=1
+    publisher: Human Resources Department, Government of Haryana
+    retrieved_at: 2026-12-20
+    note: Haryana moved Bakrid from 27 to 28 May 2026 for state departments, boards, corporations and institutions.
+  - url: https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15689.pdf#page=1
+    publisher: Human Resources Department, Government of Haryana
+    retrieved_at: 2026-12-20
+    note: Schedule I, Haryana government public offices. Original date superseded by amendment.
