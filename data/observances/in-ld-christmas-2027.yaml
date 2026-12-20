@@ -1,0 +1,17 @@
+id: in-ld-christmas-2027
+names:
+  en: Christmas
+  ta: கிறிஸ்துமஸ்
+category: regional
+scope:
+  - in-ld
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-12-25
+status: confirmed
+sources:
+  - url: https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/12/17972254073584.pdf
+    publisher: Administration of Lakshadweep
+    retrieved_at: 2026-12-20
+    note: Gazette No. 77, Annexure I, administration offices and banks.

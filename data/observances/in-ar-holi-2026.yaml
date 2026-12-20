@@ -1,0 +1,17 @@
+id: in-ar-holi-2026
+names:
+  en: Holi
+  ta: ஹோலி
+category: regional
+scope:
+  - in-ar
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-03-04
+status: confirmed
+sources:
+  - url: https://ebhavishya.arunachal.gov.in/HolidayDocuments/HolidayNotificationfortheyear2026.pdf
+    publisher: Government of Arunachal Pradesh
+    retrieved_at: 2026-12-20
+    note: Gazetted holidays, Annexure I.

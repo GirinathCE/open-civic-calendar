@@ -1,0 +1,17 @@
+id: in-up-bakrid-2026
+names:
+  en: Bakrid
+  ta: பக்ரீத்
+category: regional
+scope:
+  - in-up
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-05-28
+status: confirmed
+sources:
+  - url: https://upsic.up.gov.in/cispu/officer/viewfo/b2ZmaWNlX09yZGVyMjAyNjA1NmExNmQwOTY2YWQ4Mi5wZGY%3D#page=1
+    publisher: Uttar Pradesh State Information Commission
+    retrieved_at: 2026-12-20
+    note: Revised date per state order of 26 May 2026, referenced by the State Information Commission.

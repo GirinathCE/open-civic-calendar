@@ -1,0 +1,17 @@
+id: in-tn-uzhavar-2026
+names:
+  en: Uzhavar Thirunal
+  ta: உழவர் திருநாள்
+category: public-holiday
+scope:
+  - in-tn
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-01-17
+status: confirmed
+sources:
+  - url: https://www.stationeryprinting.tn.gov.in/extraordinary/2025/721_Ex_II_1_2025.pdf
+    publisher: Government of Tamil Nadu
+    retrieved_at: 2026-12-20
+    note: G.O. Ms. 708, 11 November 2025, public holiday annexure.

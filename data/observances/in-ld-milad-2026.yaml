@@ -1,0 +1,17 @@
+id: in-ld-milad-2026
+names:
+  en: Milad-un-Nabi
+  ta: மிலாதுன் நபி
+category: regional
+scope:
+  - in-ld
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-08-26
+status: expected
+sources:
+  - url: https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/01/17681938343951.pdf
+    publisher: Administration of Lakshadweep
+    retrieved_at: 2026-12-20
+    note: Annexure I, administration offices and banks. Check local amendments. Scheduled date subject to lunar confirmation.

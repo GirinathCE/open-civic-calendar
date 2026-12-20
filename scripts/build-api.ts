@@ -55,6 +55,7 @@ for (const obs of observances) {
   for (const src of obs.sources) uniqueSources.add(src.url);
 }
 
+const counts = new Map(regions.map(r => [r.id, [] as number[]]));
 for (const year of YEARS) {
   const occurrences = observances
     .map((obs) => {
@@ -86,12 +87,14 @@ for (const year of YEARS) {
         h.regions === "national" ||
         (Array.isArray(h.regions) && h.regions.includes(region.id))
     );
+    const localCount = regionHolidays.filter(h => h.regions !== "national").length;
+    counts.get(region.id)!.push(localCount);
     writeJson(
       path.join(String(year), "regions", `${region.id}.json`),
       {
         year,
         partial:true,
-        localCount:regionHolidays.filter(h=>h.regions!=="national").length,
+        localCount,
         region: region.id,
         timezone: region.timezone,
         count: regionHolidays.length,
@@ -117,3 +120,14 @@ writeJson("meta.json", {
 });
 
 console.log(`Built static API at ${OUT_DIR}`);
+
+const coveragePath = path.join(ROOT, "COVERAGE.md");
+const markdown = fs.readFileSync(coveragePath, "utf8").replaceAll("\r\n", "\n");
+const table = [
+  ["Region", "Code", ...YEARS.map(y => y + " local")],
+  ["---", "---", ...YEARS.map(() => "---:")],
+  ...regions.filter(r => r.id !== "in").map(r => [r.names.en, r.id, ...counts.get(r.id)!]),
+].map(row => "| " + row.join(" | ") + " |").join("\n");
+const block = /^\| Region \|[^\n]*(?:\n\|[^\n]+)*/m;
+if (!block.test(markdown)) throw new Error("Missing coverage table");
+fs.writeFileSync(coveragePath, markdown.replace(block, () => table));

@@ -65,6 +65,17 @@ for(const {id} of regions){
     assert.equal(byDay('12-25'),undefined)
    }
   }
+  assert.equal(rows.localCount,expected.length-3)
+  assert.equal(new Set(expected.map(h=>h.observanceId)).size,rows.count)
+  if(id==='in-tn'){
+   assert.equal(rows.localCount,21)
+   assert.deepEqual(expected.filter(h=>h.date===y+'-04-01').map(h=>h.category),['bank-holiday'])
+  }
+  if(['in-ld','in-an'].includes(id)&&y===2026){
+   const sameDay=expected.filter(h=>h.date==='2026-08-26')
+   assert.deepEqual(sameDay.map(h=>h.status).sort(),['confirmed','expected'])
+  }
+  if(id==='in-ld'&&y===2027)assert(!expected.some(h=>h.date==='2027-09-12'))
   all.push(...expected)
  }
  for(const c of ['','public-holiday','bank-holiday','restricted','regional','school','cultural']){

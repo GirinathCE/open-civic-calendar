@@ -1,0 +1,17 @@
+id: in-up-duj-2026
+names:
+  en: Bhai Dooj / Chitragupta Jayanti
+  ta: பாய் தூஜ் / சித்திரகுப்தர் ஜெயந்தி
+category: regional
+scope:
+  - in-up
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-11-11
+status: confirmed
+sources:
+  - url: https://www.uppolice.gov.in/pdf/holiday.pdf#page=1
+    publisher: Government of Uttar Pradesh
+    retrieved_at: 2026-12-20
+    note: Secretariat gazetted holiday schedule.

@@ -1,0 +1,17 @@
+id: in-up-holiextra-2026
+names:
+  en: Additional Holi holiday
+  ta: கூடுதல் ஹோலி விடுமுறை
+category: regional
+scope:
+  - in-up
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-03-03
+status: confirmed
+sources:
+  - url: https://information.up.gov.in/admin/UploadDocument/OtherPress/compressed_280220260400492.pdf#page=1
+    publisher: Government of Uttar Pradesh
+    retrieved_at: 2026-12-20
+    note: Additional public holiday under the Negotiable Instruments Act, 27 February notice.

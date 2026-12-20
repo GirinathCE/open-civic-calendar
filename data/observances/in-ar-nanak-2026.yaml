@@ -1,0 +1,17 @@
+id: in-ar-nanak-2026
+names:
+  en: Guru Nanak Jayanti
+  ta: குரு நானக் பிறந்த நாள்
+category: regional
+scope:
+  - in-ar
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-11-24
+status: confirmed
+sources:
+  - url: https://ebhavishya.arunachal.gov.in/HolidayDocuments/HolidayNotificationfortheyear2026.pdf
+    publisher: Government of Arunachal Pradesh
+    retrieved_at: 2026-12-20
+    note: Gazetted holidays, Annexure I.
