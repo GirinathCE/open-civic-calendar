@@ -1,0 +1,11 @@
+id: in-ap-muharram-2026
+names: {"en":"Muharram","ta":"மொகரம்"}
+category: regional
+scope: [in-ap]
+rule: {"type":"explicit","dates":{"2026":"2026-06-25"}}
+status: expected
+sources:
+  - url: "https://www.gvmc.gov.in/wss/image_uploads/26HL.pdf#page=6"
+    publisher: Government of Andhra Pradesh
+    retrieved_at: "2026-12-20"
+    note: "G.O.Rt. 2276, Annexure I, state offices. Scheduled date subject to moon sighting."

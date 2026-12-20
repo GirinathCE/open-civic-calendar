@@ -1,0 +1,11 @@
+id: in-jk-nanak-2026
+names: {"en":"Guru Nanak Jayanti","ta":"குருநானக் ஜெயந்தி"}
+category: regional
+scope: [in-jk]
+rule: {"type":"explicit","dates":{"2026":"2026-11-24"}}
+status: confirmed
+sources:
+  - url: "https://obps.jk.gov.in/BPAMSClient/HomePageHtml/HolidayOrder.pdf#page=2"
+    publisher: Government of Jammu and Kashmir
+    retrieved_at: "2026-12-20"
+    note: "Order 1894-JK(GAD), Annexure A, territory-wide schedule."

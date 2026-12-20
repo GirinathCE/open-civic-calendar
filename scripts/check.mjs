@@ -24,6 +24,23 @@ for(const {id} of regions){
    if(y===2026)assert.equal(expected.find(h=>h.observanceId.includes('bakrid'))?.date,
      {'in-ga':'2026-05-28','in-dl':'2026-05-27','in-kl':'2026-05-27'}[id])
   }
+  const added = {'in-ap':21,'in-jk':26,'in-ml':23}
+  if(y===2026 && id in added){
+   assert.equal(rows.localCount,added[id])
+   assert.equal(new Set(expected.map(h=>h.observanceId)).size,rows.count)
+   const on = md => expected.filter(h=>h.date==='2026-'+md)
+   if(id==='in-ml'){
+    assert.equal(on('05-27').length,0)
+    assert.equal(on('05-28')[0].sources.length,2)
+    for(const day of ['12-28','12-29','12-31'])assert.equal(on(day).length,1)
+   }
+   if(id==='in-jk'){
+    for(const day of ['03-21','04-14','10-20'])assert.equal(on(day).length,2)
+    for(const day of ['05-27','05-28'])assert.equal(on(day)[0].status,'expected')
+    assert.equal(on('03-04').length,0)
+   }
+   if(id==='in-ap')assert.equal(on('03-19')[0].names.ta,'உகாதி')
+  }
   all.push(...expected)
  }
  for(const c of ['','public-holiday','bank-holiday','restricted','regional','school','cultural']){

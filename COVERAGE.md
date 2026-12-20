@@ -5,7 +5,7 @@ Counts below exclude the three inherited national dates per year. Zero means no 
 | Region | Code | 2026 local | 2027 local |
 |---|---|---:|---:|
 | Andaman and Nicobar Islands | in-an | 0 | 0 |
-| Andhra Pradesh | in-ap | 0 | 0 |
+| Andhra Pradesh | in-ap | 21 | 0 |
 | Arunachal Pradesh | in-ar | 1 | 0 |
 | Assam | in-as | 1 | 0 |
 | Bihar | in-br | 1 | 0 |
@@ -18,13 +18,13 @@ Counts below exclude the three inherited national dates per year. Zero means no 
 | Himachal Pradesh | in-hp | 0 | 0 |
 | Haryana | in-hr | 0 | 0 |
 | Jharkhand | in-jh | 1 | 0 |
-| Jammu and Kashmir | in-jk | 0 | 0 |
+| Jammu and Kashmir | in-jk | 26 | 0 |
 | Karnataka | in-ka | 0 | 0 |
 | Kerala | in-kl | 19 | 0 |
 | Ladakh | in-la | 0 | 0 |
 | Lakshadweep | in-ld | 0 | 0 |
 | Maharashtra | in-mh | 1 | 0 |
-| Meghalaya | in-ml | 0 | 0 |
+| Meghalaya | in-ml | 23 | 0 |
 | Manipur | in-mn | 0 | 0 |
 | Madhya Pradesh | in-mp | 0 | 0 |
 | Mizoram | in-mz | 0 | 0 |
@@ -43,3 +43,5 @@ Counts below exclude the three inherited national dates per year. Zero means no 
 | India | in | 0 | 0 |
 
 Goa counts use Annexure I public holidays. Delhi counts use the principal government schedule. Kerala uses the closed holiday table. Restricted and optional holidays are excluded from these additions. Moon-dependent entries are marked expected until confirmed. Consult amendments before making plans.
+
+Andhra Pradesh includes Sunday observances without substitute leave. Jammu and Kashmir includes Annexure A only, with Eid-ul-Azha split into two days. Meghalaya includes the corrected Bakrid date and three compensatory closures for government offices and revenue and magisterial courts. The 2027 compensating working Saturdays are not holidays.

@@ -1,0 +1,11 @@
+id: in-jk-nauroz-2026
+names: {"en":"Nauroz","ta":"நவ்ரோஸ்"}
+category: regional
+scope: [in-jk]
+rule: {"type":"explicit","dates":{"2026":"2026-03-21"}}
+status: expected
+sources:
+  - url: "https://obps.jk.gov.in/BPAMSClient/HomePageHtml/HolidayOrder.pdf#page=2"
+    publisher: Government of Jammu and Kashmir
+    retrieved_at: "2026-12-20"
+    note: "Order 1894-JK(GAD), Annexure A, territory-wide schedule. Scheduled date subject to moon sighting."
