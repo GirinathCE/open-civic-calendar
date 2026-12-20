@@ -1,0 +1,11 @@
+id: in-ml-christmas2-2026
+names: {"en":"Christmas Festival (day 2)","ta":"கிறிஸ்துமஸ் விழா நாள் 2"}
+category: regional
+scope: [in-ml]
+rule: {"type":"explicit","dates":{"2026":"2026-12-25"}}
+status: confirmed
+sources:
+  - url: "https://meghalaya.gov.in/sites/default/files/holiday_files/GAA_78_2025_23.pdf#page=1"
+    publisher: Government of Meghalaya
+    retrieved_at: "2026-12-20"
+    note: "GAA.78/2025/23, state offices, revenue and magisterial courts and educational institutions."

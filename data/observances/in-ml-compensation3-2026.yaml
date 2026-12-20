@@ -1,0 +1,11 @@
+id: in-ml-compensation3-2026
+names: {"en":"Compensatory holiday","ta":"ஈடு செய்யும் விடுமுறை"}
+category: regional
+scope: [in-ml]
+rule: {"type":"explicit","dates":{"2026":"2026-12-31"}}
+status: confirmed
+sources:
+  - url: "https://meghalaya.gov.in/meghalaya/sites/default/files/circulars/GAA_33_98_Pt_100.pdf#page=1"
+    publisher: Government of Meghalaya
+    retrieved_at: "2026-12-20"
+    note: "Order GAA.33/98/Pt/100. State offices and revenue and magisterial courts only. Compensating workdays in February and March 2027."

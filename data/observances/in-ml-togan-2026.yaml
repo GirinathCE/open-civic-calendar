@@ -1,0 +1,11 @@
+id: in-ml-togan-2026
+names: {"en":"Pa-Togan Nengminja Sangma Memorial Day","ta":"பா தோகன் நெங்மின்ஜா சங்மா நினைவு நாள்"}
+category: regional
+scope: [in-ml]
+rule: {"type":"explicit","dates":{"2026":"2026-12-12"}}
+status: confirmed
+sources:
+  - url: "https://meghalaya.gov.in/sites/default/files/holiday_files/GAA_78_2025_23.pdf#page=1"
+    publisher: Government of Meghalaya
+    retrieved_at: "2026-12-20"
+    note: "GAA.78/2025/23, state offices, revenue and magisterial courts and educational institutions."

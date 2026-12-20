@@ -1,0 +1,11 @@
+id: in-jk-azha2-2026
+names: {"en":"Eid-ul-Azha (day 2)","ta":"பக்ரீத் இரண்டாம் நாள்"}
+category: regional
+scope: [in-jk]
+rule: {"type":"explicit","dates":{"2026":"2026-05-28"}}
+status: expected
+sources:
+  - url: "https://obps.jk.gov.in/BPAMSClient/HomePageHtml/HolidayOrder.pdf#page=2"
+    publisher: Government of Jammu and Kashmir
+    retrieved_at: "2026-12-20"
+    note: "Order 1894-JK(GAD), Annexure A, territory-wide schedule. Scheduled date subject to moon sighting."
