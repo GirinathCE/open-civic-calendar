@@ -1,0 +1,6 @@
+id: in-wb
+names: {en: West Bengal, ta: மேற்கு வங்காளம்}
+kind: state
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-WB

@@ -1,0 +1,6 @@
+id: in-as
+names: {en: Assam, ta: அசாம்}
+kind: state
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-AS

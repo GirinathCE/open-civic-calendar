@@ -1,0 +1,6 @@
+id: in-hr
+names: {en: Haryana, ta: ஹரியானா}
+kind: state
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-HR

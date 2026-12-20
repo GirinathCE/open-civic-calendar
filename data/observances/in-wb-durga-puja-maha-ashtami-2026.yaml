@@ -1,0 +1,11 @@
+id: in-wb-durga-puja-maha-ashtami-2026
+names: {"en":"Durga Puja - Maha Ashtami","ta":"துர்கா பூஜை மகா அஷ்டமி"}
+category: regional
+scope: [in-wb]
+rule: {"type":"explicit","dates":{"2026":"2026-10-19"}}
+status: confirmed
+sources:
+  - url: "https://finance.wb.gov.in/writereaddata/4188-F%28P2%29.pdf#page=1"
+    publisher: Government of West Bengal
+    retrieved_at: "2026-12-20"
+    note: "Finance Department list I"

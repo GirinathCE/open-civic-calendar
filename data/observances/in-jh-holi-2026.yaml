@@ -1,0 +1,11 @@
+id: in-jh-holi-2026
+names: {"en":"Holi","ta":"ஹோலி"}
+category: regional
+scope: [in-jh]
+rule: {"type":"explicit","dates":{"2026":"2026-03-04"}}
+status: confirmed
+sources:
+  - url: "https://dop.jharkhand.gov.in/download.aspx?id=6612&sub=%E0%A4%B5%E0%A4%B0%E0%A5%8D%E0%A4%B7+2026+%E0%A4%95%E0%A5%87+%E0%A4%B2%E0%A4%BF%E0%A4%8F+%E0%A4%9D%E0%A4%BE%E0%A4%B0%E0%A4%96%E0%A4%A3%E0%A5%8D%E0%A4%A1+%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%8D%E0%A4%AF+%E0%A4%AE%E0%A5%87%E0%A4%82+%E0%A4%8F%E0%A4%A8%E0%A5%A6%E0%A4%86%E0%A4%88%E0%A5%A6+%E0%A4%8F%E0%A4%95%E0%A5%8D%E0%A4%9F-+1881-+%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AA%E0%A4%BE%E0%A4%B2%E0%A4%95+%E0%A4%86%E0%A4%A6%E0%A5%87%E0%A4%B6+%E0%A4%8F%E0%A4%B5%E0%A4%82+%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%95+%E0%A4%B2%E0%A5%87%E0%A4%96%E0%A4%BE+%E0%A4%95%E0%A5%87+%E0%A4%A4%E0%A4%B9%E0%A4%A4+%E0%A4%98%E0%A5%8B%E0%A4%B7%E0%A4%BF%E0%A4%A4+%E0%A4%85%E0%A4%B5%E0%A4%95%E0%A4%BE%E0%A4%B6#page=3"
+    publisher: Government of Jharkhand
+    retrieved_at: "2026-12-20"
+    note: "Negotiable Instruments Act schedule"

@@ -1,0 +1,11 @@
+id: in-ar-statehood-day-2026
+names: {"en":"Statehood Day","ta":"மாநில தினம்"}
+category: regional
+scope: [in-ar]
+rule: {"type":"explicit","dates":{"2026":"2026-02-20"}}
+status: confirmed
+sources:
+  - url: "https://www.printing.arunachal.gov.in/uploads/6911b1cddf6d5.pdf#page=3"
+    publisher: Government of Arunachal Pradesh
+    retrieved_at: "2026-12-20"
+    note: "Arunachal Pradesh notification"

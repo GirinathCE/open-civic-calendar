@@ -1,0 +1,6 @@
+id: in-dl
+names: {en: Delhi, ta: டெல்லி}
+kind: union-territory
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-DL

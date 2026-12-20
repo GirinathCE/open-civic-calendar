@@ -3,7 +3,7 @@ import {
   resolveObservanceForYear,
   buildIcsCalendar,
   type Observance,
-} from "../packages/core/src/index.ts";
+} from "../packages/core/src/index.js";
 
 const sampleFixed: Observance = {
   id: "in-republic-day",

@@ -1,23 +1,25 @@
 {
-    "name":  "open-civic-calendar-monorepo",
-    "private":  true,
-    "type":  "module",
-    "packageManager":  "pnpm@9.15.0",
-    "scripts":  {
-                    "build:api":  "tsx scripts/build-api.ts",
-                    "build:feeds":  "tsx scripts/build-feeds.ts",
-                    "test":  "vitest run",
-                    "typecheck":  "pnpm -r typecheck",
-                    "validate":  "tsx scripts/validate.ts"
-                },
-    "dependencies":  {
-                         "yaml":  "^2.6.1",
-                         "zod":  "^3.23.8"
-                     },
-    "devDependencies":  {
-                            "@types/node":  "^22.10.2",
-                            "tsx":  "^4.19.2",
-                            "typescript":  "^5.7.2",
-                            "vitest":  "^2.1.8"
-                        }
+  "name": "open-civic-calendar-india",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.0",
+  "scripts": {
+    "validate": "node --import tsx scripts/validate.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build:api": "node --import tsx scripts/build-api.ts",
+    "build:feeds": "node --import tsx scripts/build-feeds.ts && node scripts/site.mjs",
+    "build:sdk": "pnpm --filter @open-civic-calendar/sdk build",
+    "build": "pnpm validate && pnpm typecheck && pnpm test && pnpm build:api && pnpm build:feeds && pnpm build:sdk && node scripts/check.mjs"
+  },
+  "dependencies": {
+    "yaml": "^2.8.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "vitest": "^3.2.6"
+  }
 }

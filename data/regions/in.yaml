@@ -1,6 +1,5 @@
 id: in
-names:
-  en: India
+names: {en: India, ta: இந்தியா}
+kind: country
 parent: null
-iso_3166_2: IN
 timezone: Asia/Kolkata

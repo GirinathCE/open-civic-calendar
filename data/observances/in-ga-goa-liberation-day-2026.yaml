@@ -1,0 +1,11 @@
+id: in-ga-goa-liberation-day-2026
+names: {"en":"Goa Liberation Day","ta":"கோவா விடுதலை தினம்"}
+category: regional
+scope: [in-ga]
+rule: {"type":"explicit","dates":{"2026":"2026-12-19"}}
+status: confirmed
+sources:
+  - url: "https://www.goa.gov.in/wp-content/uploads/2025/10/List-of-Holidays-2026.pdf#page=4"
+    publisher: Government of Goa
+    retrieved_at: "2026-12-20"
+    note: "Goa public holiday schedule"

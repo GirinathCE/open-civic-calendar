@@ -1,0 +1,6 @@
+id: in-ch
+names: {en: Chandigarh, ta: சண்டிகர்}
+kind: union-territory
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-CH

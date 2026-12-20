@@ -1,15 +1,15 @@
 id: in-gandhi-jayanti
-names:
-  en: Gandhi Jayanti
-  ta: காந்தி ஜெயந்தி
+names: {"en":"Gandhi Jayanti","ta":"காந்தி ஜெயந்தி"}
 category: public-holiday
 scope: national
-rule:
-  type: fixed
-  month: 10
-  day: 2
+rule: {"type":"fixed","month":10,"day":2}
 status: confirmed
 sources:
-  - url: https://www.india.gov.in/
-    publisher: Government of India
+  - url: "https://ctb.rajbhasha.gov.in/pdf/holiday_list_2026.pdf#page=4"
+    publisher: Department of Personnel and Training, Government of India
     retrieved_at: "2026-12-20"
+    note: "2026 central government office schedule, Annexure I."
+  - url: "https://cdnbbsr.s3waas.gov.in/s3kv05c620bb840f3c37721275743f5e1a/uploads/2026/12/2026120276.pdf#page=4"
+    publisher: Department of Personnel and Training, Government of India
+    retrieved_at: "2026-12-20"
+    note: "2027 central government office schedule, Annexure I."

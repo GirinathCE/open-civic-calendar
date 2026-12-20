@@ -1,0 +1,6 @@
+id: in-ap
+names: {en: Andhra Pradesh, ta: ஆந்திரப் பிரதேசம்}
+kind: state
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-AP

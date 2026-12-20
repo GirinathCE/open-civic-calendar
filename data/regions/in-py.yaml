@@ -1,0 +1,6 @@
+id: in-py
+names: {en: Puducherry, ta: புதுச்சேரி}
+kind: union-territory
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-PY

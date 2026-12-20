@@ -1,56 +1,33 @@
-import fs from "node:fs";
-import path from "node:path";
-import YAML from "yaml";
-import { RegionSchema, ObservanceSchema } from "../packages/core/src/index.ts";
-
-function loadYamlDir(dir: string) {
-  return fs
-    .readdirSync(dir)
-    .filter((f) => f.endsWith(".yaml") || f.endsWith(".yml"))
-    .map((file) => {
-      const fullPath = path.join(dir, file);
-      const raw = fs.readFileSync(fullPath, "utf8");
-      return { file, data: YAML.parse(raw) };
-    });
+import fs from 'node:fs'
+import {parse} from 'yaml'
+import {RegionSchema,ObservanceSchema} from '../packages/core/src/index.js'
+import names from './regions.json' with {type:'json'}
+function read<T extends {id:string}>(folder:string,schema:{parse:(v:unknown)=>T}){
+ const ids=new Set<string>()
+ return fs.readdirSync(folder).filter(f=>/\.ya?ml$/.test(f)).sort().map(file=>{
+  const path=folder+'/'+file
+  try{
+   const raw=fs.readFileSync(path,'utf8')
+   if(raw.charCodeAt(0)===65279)throw Error('BOM')
+   const row=schema.parse(parse(raw,{maxAliasCount:0}))
+   if(ids.has(row.id)||file!==row.id+'.yaml')throw Error('Duplicate or incorrect filename')
+   ids.add(row.id)
+   return row
+  }catch(e){throw Error(path+': '+e)}
+ })
 }
-
-let errors = 0;
-const regionIds = new Set<string>();
-
-console.log("Validating regions...");
-for (const { file, data } of loadYamlDir("data/regions")) {
-  const res = RegionSchema.safeParse(data);
-  if (!res.success) {
-    console.error(`Invalid region ${file}:`, res.error.format());
-    errors++;
-    continue;
-  }
-  if (regionIds.has(res.data.id)) {
-    console.error(`Duplicate region id "${res.data.id}" in ${file}`);
-    errors++;
-  }
-  regionIds.add(res.data.id);
+const regions=read('data/regions',RegionSchema)
+const records=read('data/observances',ObservanceSchema)
+if(regions.length!==37||!records.length)throw Error('Missing data')
+for(const r of regions){
+ const code=r.id.slice(3).toUpperCase() as keyof typeof names
+ const ut='AN CH DH DL JK LA LD PY'.split(' ').includes(code)
+ if(r.id==='in'?r.parent||r.kind!=='country'||r.iso_3166_2:
+   r.parent!=='in'||r.id!=='in-'+code.toLowerCase()||r.names.en!==names[code]||
+   r.iso_3166_2!=='IN-'+code||r.kind!==(ut?'union-territory':'state'))throw Error(r.id)
 }
-
-console.log("Validating observances...");
-const obsIds = new Set<string>();
-for (const { file, data } of loadYamlDir("data/observances")) {
-  const res = ObservanceSchema.safeParse(data);
-  if (!res.success) {
-    console.error(`Invalid observance ${file}:`, res.error.format());
-    errors++;
-    continue;
-  }
-  if (obsIds.has(res.data.id)) {
-    console.error(`Duplicate observance id "${res.data.id}" in ${file}`);
-    errors++;
-  }
-  obsIds.add(res.data.id);
+for(const h of records){
+ if(h.scope!=='national'&&h.scope.some(id=>!regions.some(r=>r.parent==='in'&&r.id===id)))throw Error(h.id)
+ if(h.rule.type==='explicit'&&Object.keys(h.rule.dates).some(y=>!['2026','2027'].includes(y)))throw Error(h.id)
 }
-
-if (errors > 0) {
-  console.error(`\nValidation failed with ${errors} error(s).`);
-  process.exit(1);
-}
-
-console.log(`Validation passed: ${regionIds.size} regions, ${obsIds.size} observances.`);
+console.log('Validated',regions.length,'regions and',records.length,'observances')

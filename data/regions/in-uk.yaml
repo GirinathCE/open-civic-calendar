@@ -1,0 +1,6 @@
+id: in-uk
+names: {en: Uttarakhand, ta: உத்தராகண்ட்}
+kind: state
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-UK

@@ -1,0 +1,43 @@
+# Coverage by region
+
+Counts below exclude the three inherited national dates per year. Zero means no local data was entered. Positive counts do not establish completeness.
+
+| Region | Code | 2026 local | 2027 local |
+|---|---|---:|---:|
+| Andaman and Nicobar Islands | in-an | 0 | 0 |
+| Andhra Pradesh | in-ap | 0 | 0 |
+| Arunachal Pradesh | in-ar | 1 | 0 |
+| Assam | in-as | 1 | 0 |
+| Bihar | in-br | 1 | 0 |
+| Chhattisgarh | in-cg | 0 | 0 |
+| Chandigarh | in-ch | 1 | 0 |
+| Dadra and Nagar Haveli and Daman and Diu | in-dh | 0 | 0 |
+| Delhi | in-dl | 1 | 1 |
+| Goa | in-ga | 2 | 0 |
+| Gujarat | in-gj | 0 | 0 |
+| Himachal Pradesh | in-hp | 0 | 0 |
+| Haryana | in-hr | 0 | 0 |
+| Jharkhand | in-jh | 1 | 0 |
+| Jammu and Kashmir | in-jk | 0 | 0 |
+| Karnataka | in-ka | 0 | 0 |
+| Kerala | in-kl | 3 | 0 |
+| Ladakh | in-la | 0 | 0 |
+| Lakshadweep | in-ld | 0 | 0 |
+| Maharashtra | in-mh | 1 | 0 |
+| Meghalaya | in-ml | 0 | 0 |
+| Manipur | in-mn | 0 | 0 |
+| Madhya Pradesh | in-mp | 0 | 0 |
+| Mizoram | in-mz | 0 | 0 |
+| Nagaland | in-nl | 0 | 0 |
+| Odisha | in-od | 1 | 0 |
+| Punjab | in-pb | 1 | 0 |
+| Puducherry | in-py | 1 | 0 |
+| Rajasthan | in-rj | 1 | 0 |
+| Sikkim | in-sk | 0 | 0 |
+| Tamil Nadu | in-tn | 2 | 21 |
+| Tripura | in-tr | 0 | 0 |
+| Telangana | in-ts | 0 | 0 |
+| Uttarakhand | in-uk | 0 | 0 |
+| Uttar Pradesh | in-up | 0 | 0 |
+| West Bengal | in-wb | 2 | 0 |
+| India | in | 0 | 0 |

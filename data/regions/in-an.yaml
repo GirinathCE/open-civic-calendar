@@ -1,0 +1,6 @@
+id: in-an
+names: {en: Andaman and Nicobar Islands, ta: அந்தமான் நிக்கோபார் தீவுகள்}
+kind: union-territory
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-AN

@@ -1,3 +1,4 @@
+import './validate.js'
 import fs from "node:fs";
 import path from "node:path";
 import { parse } from "yaml";
@@ -59,7 +60,7 @@ for (const region of regions) {
     buildIcsCalendar(`${region.names.en} Civic Calendar`, regionEvents)
   );
 
-  const categories = [...new Set(regionEvents.map((e) => e.observance.category))];
+  const categories = ['public-holiday','bank-holiday','restricted','regional','school','cultural'];
   for (const category of categories) {
     const filtered = regionEvents.filter(
       (e) => e.observance.category === category

@@ -1,3 +1,4 @@
+import './validate.js'
 import fs from "node:fs";
 import path from "node:path";
 import { parse } from "yaml";
@@ -89,6 +90,8 @@ for (const year of YEARS) {
       path.join(String(year), "regions", `${region.id}.json`),
       {
         year,
+        partial:true,
+        localCount:regionHolidays.filter(h=>h.regions!=="national").length,
         region: region.id,
         timezone: region.timezone,
         count: regionHolidays.length,
@@ -107,6 +110,7 @@ writeJson("meta.json", {
   version: DATA_VERSION,
   generatedAt: new Date().toISOString(),
   coverage,
+  partial:true,
   sourceCount: uniqueSources.size,
   regionCount: regions.length,
   observanceCount: observances.length,

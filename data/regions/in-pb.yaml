@@ -1,0 +1,6 @@
+id: in-pb
+names: {en: Punjab, ta: பஞ்சாப்}
+kind: state
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-PB
