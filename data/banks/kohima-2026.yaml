@@ -1,0 +1,282 @@
+office: kohima
+name: Kohima
+region: in-nl
+year: 2026
+holidays:
+  - id: bank-kohima-2026-01-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-01-01
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: New Year’s Day/Gaan-Ngai. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-01-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-01-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Republic Day. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-03-04
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-04
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-03-21
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-21
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-04-03
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-03
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Good Friday. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-05-28
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-28
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Bakri ID (Id-Uz-Zuha). The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-08-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-15
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Independence Day/Parsi New Year (Shahenshahi). The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-10-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-02
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahatma Gandhi Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-10-19
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-19
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-10-20
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-20
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-11-24
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-11-24
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, November 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-12-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-12-01
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Indigenous Faith Day/State Inauguration Day. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-12-23
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-12-23
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas Celebrations/General Election to Municipal Corporation. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-12-24
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-12-24
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas Eve. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-12-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-12-25
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas. The legend may contain occasions specific to other offices."
+  - id: bank-kohima-2026-12-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-nl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-12-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2026, Kohima regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas. The legend may contain occasions specific to other offices."
+source:
+  url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+  publisher: Reserve Bank of India
+  retrieved_at: 2026-12-20
+  note: All twelve months selected separately for 2026; Kohima regional office row. Empty rows mean no matrix entries available in the retrieved snapshot.

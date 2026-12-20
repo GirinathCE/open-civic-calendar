@@ -1,0 +1,17 @@
+id: in-as-nanaklachit-2026
+names:
+  en: Guru Nanak Jayanti and Lachit Divas
+  ta: குரு நானக் ஜெயந்தி மற்றும் லசித் தினம்
+category: regional
+scope:
+  - in-as
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-11-24
+status: confirmed
+sources:
+  - url: https://gad.assam.gov.in/sites/default/files/public_utility/Holiday%20List%20%2C%202026.pdf
+    publisher: Government of Assam
+    retrieved_at: 2026-12-20
+    note: GAD notification 221561/440, paragraph 1, state offices and revenue and magisterial courts. Check amendments.

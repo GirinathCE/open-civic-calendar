@@ -39,9 +39,20 @@ console.log(await nextHoliday('2026-12-31','in',baseUrl))
 
 The default URL targets the existing public Pages project and will only reflect this edition after deployment. isHoliday includes all recorded categories. nextHoliday searches strictly after a date through 2027. null means no matching record in coverage.
 
+## RBI bank holiday calendars
+
+The website's calendar selector switches between civic holidays and RBI office-based bank holidays. The RBI matrix was queried for each month of 2026 and 2027 on 20 December 2026. It has 34 office rows, and 2027 has gaps. Data is stored separately from civic observances so office-level bank closures are not presented as statewide public holidays.
+
+- [List RBI offices](https://girinathce.github.io/open-civic-calendar/api/v1/bank-offices.json) — office IDs and associated regions.
+- [Chennai bank holidays for 2026](https://girinathce.github.io/open-civic-calendar/api/v1/2026/banks/chennai.json) — example year-specific bank calendar.
+- [Chennai bank calendar feed](https://girinathce.github.io/open-civic-calendar/feeds/banks/chennai.ics) — both years.
+- The JSON contains one record per matrix date and second/fourth Saturday records calculated from the RBI policy. Coincident dates can have separate records. The matrix date legend is preserved in source notes. Generic bank holiday titles avoid misattributing a festival to an office.
+- matrixAvailable: false means no office-specific matrix dates were listed. Seven offices have this status in 2027. Even a positive count is partial. Sundays, unscheduled closures, alternate branch hours and subsequent official amendments are outside this snapshot. Check the RBI matrix and your branch.
+- The existing civic SDK and region feeds remain independent. Bank endpoints can be consumed using native fetch.
+
 ## Adding dates
 
-Use a new data/observances/<id>.yaml following a nearby record. Cite the exact official notice, issuer, ISO retrieval date, affected jurisdiction and applicability. Use quoted year and civil date for explicit rules. Check amended notifications, overlaps, category and the Tamil translation manually. URL checks enforce HTTPS and government domain patterns. Human review verifies content and authority. Never infer a local date by copying another state or year.
+Use a new data/observances/<id>.yaml following a nearby record. Cite the exact official notice, issuer, ISO retrieval date, affected jurisdiction and applicability. Use quoted year and civil date for explicit rules. Check amended notifications, overlaps, category and the Tamil translation manually. URL checks enforce HTTPS and government domain patterns, with an exact URL-path exception for the official Gujarat Secondary and Higher Secondary Education Board copy of the state notification. Human review verifies content and authority. Never infer a local date by copying another state or year.
 
 ## Deployment
 

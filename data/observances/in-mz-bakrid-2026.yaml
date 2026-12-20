@@ -1,0 +1,17 @@
+id: in-mz-bakrid-2026
+names:
+  en: Bakrid
+  ta: பக்ரீத்
+category: public-holiday
+scope:
+  - in-mz
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-05-28
+status: confirmed
+sources:
+  - url: https://gad.mizoram.gov.in/uploads/attachments/2026/05/e249f14b135ac3046e5ac0a9dbf2edcf/posts-610-om-shifting-of-id-ul-zuha-to-28th-may-2026.pdf
+    publisher: Government of Mizoram
+    retrieved_at: 2026-12-20
+    note: GAD office memorandum dated 23 May 2026, replaces 27 May. Government offices, PSUs, schools and banking institutions.

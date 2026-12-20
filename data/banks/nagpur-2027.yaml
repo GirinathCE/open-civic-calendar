@@ -1,0 +1,10 @@
+office: nagpur
+name: Nagpur
+region: in-mh
+year: 2027
+holidays: []
+source:
+  url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+  publisher: Reserve Bank of India
+  retrieved_at: 2026-12-20
+  note: All twelve months selected separately for 2027; Nagpur regional office row. Empty rows mean no matrix entries available in the retrieved snapshot.

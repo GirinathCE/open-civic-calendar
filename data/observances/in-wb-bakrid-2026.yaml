@@ -1,0 +1,17 @@
+id: in-wb-bakrid-2026
+names:
+  en: Bakrid
+  ta: பக்ரீத்
+category: public-holiday
+scope:
+  - in-wb
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-05-28
+status: confirmed
+sources:
+  - url: https://finance.wb.gov.in/writereaddata/1814-F%28P2%29.pdf
+    publisher: Government of West Bengal
+    retrieved_at: 2026-12-20
+    note: Finance notification 1814-F(P2), 22 May 2026. Supersedes 26 and 27 May.

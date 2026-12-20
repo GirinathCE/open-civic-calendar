@@ -4,29 +4,41 @@
 *{box-sizing:border-box}body{margin:0;background:#f7f6ef;color:#173932;font:16px/1.55 system-ui}main,header>div{width:min(940px,91%);margin:auto}header{background:#103d37;color:#fffbef;padding:36px 0 50px;border-top:5px solid #ef994d}small{letter-spacing:2px;font-weight:700;font-size:12px;color:#ffd49f}h1{font:normal clamp(37px,6vw,68px) Georgia;margin:17px 0}header p{margin:0;color:#c8e1d8}nav{display:flex;gap:12px;align-items:end;flex-wrap:wrap;background:white;padding:17px;border-radius:14px;margin:-26px 0 22px;box-shadow:0 3px 10px #17393212}label{font-weight:650;font-size:14px}label:first-child{flex:1;min-width:180px}select,button{display:block;max-width:100%;margin-top:6px;border:1px solid #bbcbc7;border-radius:7px;padding:12px;font:16px system-ui;background:white;color:#163a33;width:100%}button{background:#176653;color:white;cursor:pointer;width:auto}#status{border-left:4px solid #db8d36;padding:8px 14px;background:#ffefd9}article{display:grid;grid-template-columns:95px 1fr;gap:15px;border-top:1px solid #ced9d2;padding:22px 0}time{font:bold 23px Georgia}h3{margin:0;font-size:19px}summary,a{cursor:pointer;color:#116350}details{font-size:14px;margin-top:9px}p{margin:8px 0}footer{margin:28px 0;font-size:14px}span{font-size:13px;color:#506c60}h2{font:normal 30px Georgia}@media(max-width:540px){nav label:first-child{flex-basis:100%}article{grid-template-columns:64px 1fr;gap:8px}time{font-size:19px}header{padding-top:23px}button{flex:1}}
 </style>
 <header><div><small>OPEN CIVIC CALENDAR &nbsp; / &nbsp; INDIA</small><h1>India’s civic calendar</h1><p>28 states · 8 union territories · 2026 and 2027</p></div></header>
-<main><nav><label>Region<select id="region"></select></label><label>Year<select id="year"><option>2026</option><option selected>2027</option></select></label><button id="save">Download .ics · both years</button></nav>
+<main><nav><label>Calendar<select id="mode"><option value="civic">Civic holidays</option><option value="bank">RBI bank holidays</option></select></label><label style="flex:1;min-width:180px"><span id="region-label" style="color:inherit;font-size:inherit">Region</span><select id="region"></select></label><label>Year<select id="year"><option>2026</option><option selected>2027</option></select></label><button id="save">Download .ics · both years</button></nav>
 <div id="status" role="status"></div><h2 id="heading"></h2><section id="list"></section><footer>Partial coverage. Check the issuing authority for revisions and sector-specific closures. An unlisted date does not establish a working day.<p>Created and maintained by <a href="https://github.com/GirinathCE">Girinath R</a> &middot; <a href="https://github.com/GirinathCE/open-civic-calendar">Source code</a></p></footer></main>
 <script>
 const data=/*DATA*/null
 const $=id=>document.getElementById(id)
 const r=$('region'),y=$('year')
-for(const item of data.regions)r.add(new Option(item.names.en+' · '+item.names.ta,item.id))
-r.value='in-tn'
+const mode=$('mode')
+function bankMode(){return mode.value==='bank'}
+function populate(){
+ r.replaceChildren()
+ $('region-label').textContent=bankMode()?'RBI regional office':'Region'
+ for(const item of bankMode()?data.banks.offices:data.regions)
+  r.add(new Option(bankMode()?item.name:item.names.en+' · '+item.names.ta,item.id))
+ r.value=bankMode()?'chennai':'in-tn'
+}
+populate()
 function add(parent,tag,text){
  const el=document.createElement(tag);el.textContent=text;parent.append(el);return el
 }
 function render(){
- const rows=data[y.value].filter(h=>h.regions==='national'||h.regions.includes(r.value))
+ const bank=bankMode()?data.banks[y.value][r.value]:null
+ const rows=bank?bank.holidays:data[y.value].filter(h=>h.regions==='national'||h.regions.includes(r.value))
  const local=rows.filter(h=>h.regions!=='national').length
  $('status').textContent=local?'Partial coverage · '+local+' local entries and '+(rows.length-local)+' national observances. Check source notes for scope.':'National observances only. No local entries included for this selection.'
+ if(bank)$('status').textContent=bank.matrixAvailable
+  ? 'RBI '+bank.name+' office · '+bank.matrixCount+' listed dates plus 24 policy-based Saturday closures. Schedule may be incomplete.'
+  : 'RBI '+bank.name+' office · No listed dates available for '+y.value+'. Only the second and fourth Saturday policy is shown. Coverage is incomplete.'
  $('heading').textContent=rows.length+' entries in '+y.value
  const list=$('list');list.replaceChildren()
  for(const h of rows){
  const row=add(list,'article','')
  add(row,'time',new Date(h.date+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'}))
  const content=add(row,'div','');add(content,'h3',h.names.en);add(content,'p',h.names.ta).lang='ta'
- add(content,'span',(h.regions==='national'?'India':r.value.toUpperCase())+' · '+h.category.replaceAll('-',' ')+(h.status==='confirmed'?'':' · Tentative'))
- if(h.regions!=='national')add(content,'p',h.sources[0].note)
+ add(content,'span',(bank?bank.name:h.regions==='national'?'India':r.value.toUpperCase())+' · '+h.category.replaceAll('-',' ')+(h.status==='confirmed'?'':' · Tentative'))
+ if(bank||h.regions!=='national')add(content,'p',h.sources[0].note)
  const details=add(content,'details','');add(details,'summary','Official sources')
  for(const s of h.sources){
  const a=add(details,'a',s.publisher);a.href=s.url;a.target='_blank';a.rel='noopener noreferrer'
@@ -34,10 +46,10 @@ function render(){
  }
  }
 }
-r.onchange=y.onchange=render;render()
+r.onchange=y.onchange=render;mode.onchange=()=>{populate();render()};render()
 $('save').onclick=()=>{
- const link=document.createElement('a');link.download=r.value+'.ics'
- link.href=URL.createObjectURL(new Blob([data.feeds[r.value]],{type:'text/calendar;charset=utf-8'}))
+ const link=document.createElement('a');link.download=(bankMode()?'bank-':'')+r.value+'.ics'
+ link.href=URL.createObjectURL(new Blob([(bankMode()?data.banks.feeds:data.feeds)[r.value]],{type:'text/calendar;charset=utf-8'}))
  link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)
 }
 </script></html>

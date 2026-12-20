@@ -1,0 +1,17 @@
+id: in-as-kati-2026
+names:
+  en: Kati Bihu and Durga Puja
+  ta: காதி பிஹு மற்றும் துர்கா பூஜை
+category: regional
+scope:
+  - in-as
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-10-18
+status: confirmed
+sources:
+  - url: https://gad.assam.gov.in/sites/default/files/public_utility/Holiday%20List%20%2C%202026.pdf
+    publisher: Government of Assam
+    retrieved_at: 2026-12-20
+    note: GAD notification 221561/440, paragraph 1, state offices and revenue and magisterial courts. Check amendments.

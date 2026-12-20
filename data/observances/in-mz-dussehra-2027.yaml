@@ -1,0 +1,17 @@
+id: in-mz-dussehra-2027
+names:
+  en: Dussehra
+  ta: தசரா
+category: regional
+scope:
+  - in-mz
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-10-09
+status: confirmed
+sources:
+  - url: https://gad.mizoram.gov.in/uploads/attachments/2026/09/910322a60b51aead327c602416ce2e34/posts-652-om-holiday-2027-mizo-version.pdf
+    publisher: Government of Mizoram
+    retrieved_at: 2026-12-20
+    note: GAD memorandum F-23012/36/2025-ESTT-GAD, 7 Sep 2026, section 1, government offices. Check amendments.

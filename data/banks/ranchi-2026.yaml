@@ -1,0 +1,384 @@
+office: ranchi
+name: Ranchi
+region: in-jh
+year: 2026
+holidays:
+  - id: bank-ranchi-2026-01-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-01-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Republic Day. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-02-23
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-02-23
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, February 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Municipal (General) Election 2026. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-03-03
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-03
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-03-04
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-04
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-03-21
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-21
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-03-27
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-27
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Shree Ram Navami (Chaite Dasain). The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-03-31
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-31
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahavir Janmakalyanak/Mahavir Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-04-03
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-03
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Good Friday. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-04-14
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-14
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-05-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-01
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-05-28
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-28
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Bakri ID (Id-Uz-Zuha). The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-06-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-06-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, June 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-08-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-15
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Independence Day/Parsi New Year (Shahenshahi). The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-08-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-09-04
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-09-04
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, September 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-09-22
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-09-22
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, September 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Karma Puja. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-10-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-02
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahatma Gandhi Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-10-19
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-19
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-10-20
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-20
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-11-16
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-11-16
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, November 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Chhath Puja/Surya Shashti Dala Chhath  (Prath Arghya). The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-11-24
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-11-24
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, November 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima. The legend may contain occasions specific to other offices."
+  - id: bank-ranchi-2026-12-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jh
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-12-25
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2026, Ranchi regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas. The legend may contain occasions specific to other offices."
+source:
+  url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+  publisher: Reserve Bank of India
+  retrieved_at: 2026-12-20
+  note: All twelve months selected separately for 2026; Ranchi regional office row. Empty rows mean no matrix entries available in the retrieved snapshot.

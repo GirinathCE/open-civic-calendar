@@ -1,0 +1,17 @@
+id: in-mz-new2-2026
+names:
+  en: New Year Celebration
+  ta: புத்தாண்டு கொண்டாட்டம்
+category: bank-holiday
+scope:
+  - in-mz
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-01-02
+status: confirmed
+sources:
+  - url: https://gad.mizoram.gov.in/uploads/attachments/2025/11/80c6deca1a34068dc57b0bccec3c7a3d/posts-543-bank-holiday-2026.pdf
+    publisher: Government of Mizoram
+    retrieved_at: 2026-12-20
+    note: GAD office memorandum F-23012/36/2025-ESTT-GAD, 7 Nov 2025. Banks and financial institutions only.

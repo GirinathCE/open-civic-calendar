@@ -1,0 +1,17 @@
+id: in-mz-closing-2026
+names:
+  en: Annual closing of bank accounts
+  ta: வங்கிக் கணக்குகள் ஆண்டு முடிவு
+category: bank-holiday
+scope:
+  - in-mz
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-04-01
+status: confirmed
+sources:
+  - url: https://gad.mizoram.gov.in/uploads/attachments/2025/11/80c6deca1a34068dc57b0bccec3c7a3d/posts-543-bank-holiday-2026.pdf
+    publisher: Government of Mizoram
+    retrieved_at: 2026-12-20
+    note: Commercial banks only.

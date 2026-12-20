@@ -1,0 +1,17 @@
+id: in-la-polling-2026
+names:
+  en: Panchayat and Municipal Council Election Holiday
+  ta: ஊராட்சி மற்றும் நகராட்சித் தேர்தல் விடுமுறை
+category: public-holiday
+scope:
+  - in-la
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-11-21
+status: expected
+sources:
+  - url: https://cdnbbsr.s3waas.gov.in/s395192c98732387165bf8e396c0f2dad2/uploads/2026/11/202611191666244911.pdf
+    publisher: Administration of Ladakh
+    retrieved_at: 2026-12-20
+    note: Order 568-LA (GAD) of 2026, 19 November. Polling-related public closure as scheduled in the order. Later election amendments have not been verified.

@@ -1,0 +1,768 @@
+- id: bank-saturday-2026-01-10
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-01-10
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-01-24
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-01-24
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-02-14
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-02-14
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-02-28
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-02-28
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-03-14
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-03-14
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-03-28
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-03-28
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-04-11
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-04-11
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-04-25
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-04-25
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-05-09
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-05-09
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-05-23
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-05-23
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-06-13
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-06-13
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-06-27
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-06-27
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-07-11
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-07-11
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-07-25
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-07-25
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-08-08
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-08-08
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-08-22
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-08-22
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-09-12
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-09-12
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-09-26
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-09-26
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-10-10
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-10-10
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-10-24
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-10-24
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-11-14
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-11-14
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-11-28
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-11-28
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-12-12
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-12-12
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2026-12-26
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2026": 2026-12-26
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-01-09
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-01-09
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-01-23
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-01-23
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-02-13
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-02-13
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-02-27
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-02-27
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-03-13
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-03-13
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-03-27
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-03-27
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-04-10
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-04-10
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-04-24
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-04-24
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-05-08
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-05-08
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-05-22
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-05-22
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-06-12
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-06-12
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-06-26
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-06-26
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-07-10
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-07-10
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-07-24
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-07-24
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-08-14
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-08-14
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-08-28
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-08-28
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-09-11
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-09-11
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-09-25
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-09-25
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-10-09
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-10-09
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-10-23
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-10-23
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-11-13
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-11-13
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-11-27
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-11-27
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-12-11
+  names:
+    en: Second Saturday bank holiday
+    ta: இரண்டாம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-12-11
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.
+- id: bank-saturday-2027-12-25
+  names:
+    en: Fourth Saturday bank holiday
+    ta: நான்காம் சனிக்கிழமை வங்கி விடுமுறை
+  category: bank-holiday
+  scope: national
+  rule:
+    type: explicit
+    dates:
+      "2027": 2027-12-25
+  status: confirmed
+  sources:
+    - url: https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=34844
+      publisher: Reserve Bank of India
+      retrieved_at: 2026-12-20
+      note: Bank holiday on second and fourth Saturdays effective September 2015; date calculated from the published rule. Check later changes.

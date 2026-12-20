@@ -1,0 +1,367 @@
+office: bengaluru
+name: Bengaluru
+region: in-ka
+year: 2027
+holidays:
+  - id: bank-bengaluru-2027-01-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-15
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-01-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-26
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Republic Day. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-03-06
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-06
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Maha Shivratri (Maha vad-13). The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-03-10
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-10
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-03-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-26
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Good Friday. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-04-01
+    names:
+      en: Annual closing of bank accounts
+      ta: வங்கிக் கணக்குகள் ஆண்டு முடிவு
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-04-01
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2027, Bengaluru regional office. Banks’ Closing of Accounts. Date legend across offices: Yearly Closing of Banks Account. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-04-07
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-04-07
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Gudi Padava/Ugadi/Sajibu Nongmapanba (Cheiraoba)/Telugu New Year's Day. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-04-14
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-04-14
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-05-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-05-01
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: May Day (Labour Day). The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-05-17
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-05-17
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha). The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-06-16
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-06-16
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, June 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Muharram (Ashoora)/10th Moharrum (Shahadat Imam Hussain Ra)/Last Day of Moharam. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-09-04
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-09-04
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, September 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Ganesh Chaturthi (1st Day)/Samvatsari (Chaturthi Paksha)/Vinayaka Chaturthi/Varasiddhi Vinayaka Vrata. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-09-29
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-09-29
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, September 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahalaya Amavasye. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-10-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-02
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahatma Gandhi’s Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-10-09
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-09
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-10-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-15
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Laxmi Puja/Maharishi Valmiki's Birthday/Kumar Purnima. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-10-28
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-28
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Deepavali/Naraka Chaturdashi/Kali Puja & Diwali. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-10-30
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-30
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-11-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-11-01
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, November 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Kut/Kannada Rajyosthava. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-11-16
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-11-16
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, November 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Kanakadasa Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-bengaluru-2027-12-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ka
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-25
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Bengaluru regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas Day. The legend may contain occasions specific to other offices."
+source:
+  url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+  publisher: Reserve Bank of India
+  retrieved_at: 2026-12-20
+  note: All twelve months selected separately for 2027; Bengaluru regional office row. Empty rows mean no matrix entries available in the retrieved snapshot.
