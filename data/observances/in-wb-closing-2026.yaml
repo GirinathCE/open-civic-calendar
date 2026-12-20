@@ -1,0 +1,17 @@
+id: in-wb-closing-2026
+names:
+  en: Annual closing of bank accounts
+  ta: வங்கிக் கணக்குகள் ஆண்டு முடிவு
+category: bank-holiday
+scope:
+  - in-wb
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-04-01
+status: confirmed
+sources:
+  - url: https://finance.wb.gov.in/writereaddata/4188-F%28P2%29.pdf
+    publisher: Government of West Bengal
+    retrieved_at: 2026-12-20
+    note: Commercial banks only.

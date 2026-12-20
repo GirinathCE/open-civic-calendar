@@ -1,3 +1,4 @@
+import { readBankData, bankEvents } from './banks.js'
 import './validate.js'
 import fs from "node:fs";
 import path from "node:path";
@@ -75,4 +76,11 @@ for (const region of regions) {
   }
 }
 
+const banks = readBankData(regions.map(r=>r.id));
+fs.mkdirSync(path.join(OUT_DIR, 'banks'), {recursive:true});
+for (const office of banks.offices) {
+  const events = banks.schedules.filter(s=>s.office===office.id)
+    .flatMap(s=>bankEvents([...s.holidays,...banks.weekends],s.year));
+  writeFeed('banks/'+office.id+'.ics', buildIcsCalendar(office.name+' - Bank holidays',events));
+}
 console.log(`Built .ics feeds at ${OUT_DIR}`);

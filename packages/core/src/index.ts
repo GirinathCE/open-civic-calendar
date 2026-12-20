@@ -5,7 +5,7 @@ const label=z.string().trim().min(1).regex(/^[^\r\n]+$/)
 
 export const SourceSchema = z.object({
   url: z.string().url().refine(v=>{
-    try {const u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&u.pathname!=='/'&&/(?:\.gov\.in|\.nic\.in|^www\.rbi\.org\.in)$/.test(u.hostname)} catch{return false}
+    try {const u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password&&!u.port&&u.pathname!=='/'&&(/(?:\.gov\.in|\.nic\.in|^www\.rbi\.org\.in)$/.test(u.hostname)||(u.hostname==="schoolreg.gseb.org"&&u.pathname==="/Instructions/general_holidays_2026.pdf"))} catch{return false}
   }),
   publisher: label,
   retrieved_at: date,

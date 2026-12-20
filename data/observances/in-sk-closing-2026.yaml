@@ -1,0 +1,17 @@
+id: in-sk-closing-2026
+names:
+  en: Annual closing of bank accounts
+  ta: வங்கிக் கணக்குகள் ஆண்டு முடிவு
+category: bank-holiday
+scope:
+  - in-sk
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-04-01
+status: confirmed
+sources:
+  - url: https://www.sikkim.gov.in/uploads/Gazette/447_20260213.pdf
+    publisher: Government of Sikkim
+    retrieved_at: 2026-12-20
+    note: Commercial banks only.

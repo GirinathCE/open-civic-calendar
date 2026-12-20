@@ -5,7 +5,7 @@ import {readFileSync} from 'node:fs'
 import {parse} from 'yaml'
 const h=ObservanceSchema.parse(parse(readFileSync('data/observances/in-republic-day.yaml','utf8')))
 it('requires real dates, approved host suffix and nonempty evidence',()=>{
- for(const url of ['https://www.india.gov.in/','https://gov.in.example.org/list','http://test.gov.in/path'])
+ for(const url of ['https://www.india.gov.in/','https://gov.in.example.org/list','http://test.gov.in/path','https://schoolreg.gseb.org/other.pdf'])
  expect(SourceSchema.safeParse({...h.sources[0],url}).success).toBe(false)
  expect(ObservanceSchema.safeParse({...h,sources:[]}).success).toBe(false)
  expect(ObservanceSchema.safeParse({...h,rule:{type:'explicit',dates:{2026:'2027-02-01'}}}).success).toBe(false)
@@ -25,4 +25,8 @@ it('queries by region and year, preserves the legacy SDK and rolls over',async()
  expect(c.getIcsUrl('in-tn')).toBe('https://example.org/feeds/in-tn.ics')
  expect((await nextHoliday('2026-12-30'))?.date).toBe('2027-01-26')
  await expect(isHoliday('2026-02-29')).rejects.toThrow()
+})
+
+it('accepts the exact Gujarat Board notification URL',()=>{
+ expect(SourceSchema.safeParse({...h.sources[0],url:'https://schoolreg.gseb.org/Instructions/general_holidays_2026.pdf'}).success).toBe(true)
 })

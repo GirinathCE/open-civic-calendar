@@ -1,0 +1,21 @@
+id: in-mz-buddha-2026
+names:
+  en: Buddha Purnima
+  ta: புத்த பூர்ணிமா
+category: bank-holiday
+scope:
+  - in-mz
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-05-01
+status: confirmed
+sources:
+  - url: https://gad.mizoram.gov.in/uploads/attachments/2025/11/80c6deca1a34068dc57b0bccec3c7a3d/posts-543-bank-holiday-2026.pdf
+    publisher: Government of Mizoram
+    retrieved_at: 2026-12-20
+    note: GAD office memorandum F-23012/36/2025-ESTT-GAD, 7 Nov 2025. Banks and financial institutions only. The notice prints an inconsistent weekday. ISO date 2026-05-01 matches the RBI Aizawl matrix.
+  - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+    publisher: Reserve Bank of India
+    retrieved_at: 2026-12-20
+    note: Select May 2026 and Aizawl; the 1 May date is listed.

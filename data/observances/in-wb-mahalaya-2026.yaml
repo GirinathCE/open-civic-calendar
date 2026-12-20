@@ -1,0 +1,17 @@
+id: in-wb-mahalaya-2026
+names:
+  en: Mahalaya
+  ta: மகாளய அமாவாசை
+category: public-holiday
+scope:
+  - in-wb
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-10-10
+status: confirmed
+sources:
+  - url: https://finance.wb.gov.in/writereaddata/4188-F%28P2%29.pdf
+    publisher: Government of West Bengal
+    retrieved_at: 2026-12-20
+    note: Finance notification 4188-F(P2), List I, NI Act public holidays. Check subsequent amendments.

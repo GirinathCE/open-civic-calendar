@@ -1,3 +1,4 @@
+import { readBankData, bankEvents, bankPayload } from './banks.js'
 import './validate.js'
 import fs from "node:fs";
 import path from "node:path";
@@ -109,6 +110,22 @@ for (const year of YEARS) {
   };
 }
 
+const banks = readBankData(regions.map(r=>r.id));
+const bankMatrixCount = banks.schedules.reduce((n,s)=>n+s.holidays.length,0);
+writeJson("bank-offices.json", { offices: banks.offices, partial: true, years: YEARS });
+for (const schedule of banks.schedules) {
+  const events = bankEvents([...schedule.holidays, ...banks.weekends], schedule.year);
+  writeJson(path.join(String(schedule.year), "banks", schedule.office + ".json"), {
+    year: schedule.year, office: schedule.office, name: schedule.name, region: schedule.region,
+    timezone: "Asia/Kolkata", partial: true, count: events.length,
+    matrixCount: schedule.holidays.length, matrixAvailable: schedule.holidays.length > 0, source: schedule.source, holidays: bankPayload(events)
+  });
+}
+for (const h of [...banks.schedules.flatMap(s=>s.holidays), ...banks.weekends]) {
+  for (const source of h.sources) uniqueSources.add(source.url);
+  writeJson(path.join("observances", h.id+".json"), h);
+}
+
 writeJson("meta.json", {
   version: DATA_VERSION,
   generatedAt: new Date().toISOString(),
@@ -117,6 +134,9 @@ writeJson("meta.json", {
   sourceCount: uniqueSources.size,
   regionCount: regions.length,
   observanceCount: observances.length,
+  bankOfficeCount: banks.offices.length,
+  bankMatrixCount,
+  bankWeekendCount: banks.weekends.length,
 });
 
 console.log(`Built static API at ${OUT_DIR}`);

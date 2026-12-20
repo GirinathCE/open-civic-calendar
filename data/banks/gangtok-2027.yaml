@@ -1,0 +1,384 @@
+office: gangtok
+name: Gangtok
+region: in-sk
+year: 2027
+holidays:
+  - id: bank-gangtok-2027-01-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-01
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: New Year’s Day. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-01-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-15
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Maghe Sankranti/Makara Sankranti/Uttarayana Punya Kala/Pongal/Magh Bihu. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-01-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-26
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Republic Day. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-03-10
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-10
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-03-22
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-22
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Holi/Bihar Diwas/Holika Dahan/Dol Jatra. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-03-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-26
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Good Friday. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-04-14
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-04-14
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dr. Baba Saheb Ambedkar's Jayanti/Biju/Buisu Festival/Cheiraoba/Tamil New Year's Day/Bohag Bihu. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-04-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-04-15
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-06-18
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-06-18
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, June 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Sant Guru Kabir Jayanti/Saga Dawa. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-07-13
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-07-13
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, July 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Bhanu Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-08-06
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-08-06
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Drukpa She-Zi. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-08-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-08-25
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-09-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-09-15
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, September 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Pang-Lhabsol/Sree Narayana Guru Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-10-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-02
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahatma Gandhi’s Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-10-11
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-11
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Durga Puja (Dasain). The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-10-12
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-12
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Durga Puja (Dasain). The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-10-29
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-29
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Diwali/Dussehra (Deepavali)/Laxmi Puja. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-10-30
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-30
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Laxmi Puja (Deepavali)/Vikram Samvant New Year Day/Govardhan Pooja. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-12-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-25
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas Day. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-12-29
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-29
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Losoong / Namsoong. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-12-30
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-30
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Death Anniversary of U Kiang Nongbah/Losoong / Namsoong. The legend may contain occasions specific to other offices."
+  - id: bank-gangtok-2027-12-31
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-sk
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-31
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Gangtok regional office. Holiday under Negotiable Instruments Act. Date legend across offices: New Year's Eve/Losoong / Namsoong. The legend may contain occasions specific to other offices."
+source:
+  url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+  publisher: Reserve Bank of India
+  retrieved_at: 2026-12-20
+  note: All twelve months selected separately for 2027; Gangtok regional office row. Empty rows mean no matrix entries available in the retrieved snapshot.

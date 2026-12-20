@@ -1,0 +1,17 @@
+id: in-mh-christmas-2026
+names:
+  en: Christmas
+  ta: கிறிஸ்துமஸ்
+category: public-holiday
+scope:
+  - in-mh
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-12-25
+status: confirmed
+sources:
+  - url: https://maharashtra.gov.in/site/Upload/pdf/Public-Holiday-2026.pdf
+    publisher: Government of Maharashtra
+    retrieved_at: 2026-12-20
+    note: Gazette PHD-1125/C.R.199/Japuk (29), Part A, public holidays.

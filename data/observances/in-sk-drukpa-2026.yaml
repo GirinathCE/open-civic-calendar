@@ -1,0 +1,17 @@
+id: in-sk-drukpa-2026
+names:
+  en: Drukpa Tshe-zi
+  ta: ட்ருக்பா சே-சி
+category: bank-holiday
+scope:
+  - in-sk
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-07-18
+status: confirmed
+sources:
+  - url: https://www.sikkim.gov.in/uploads/Gazette/447_20260213.pdf
+    publisher: Government of Sikkim
+    retrieved_at: 2026-12-20
+    note: Gazette 447, Home Department notice 96/Home/2025. Banks only. Check later amendments.

@@ -1,0 +1,333 @@
+office: shillong
+name: Shillong
+region: in-ml
+year: 2027
+holidays:
+  - id: bank-shillong-2027-01-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-01
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: New Year’s Day. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-01-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-26
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Republic Day. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-03-10
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-10
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-03-23
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-23
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-03-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-26
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Good Friday. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-05-17
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-05-17
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha). The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-07-12
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-07-12
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, July 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Beh Deinkhlam. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-07-17
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-07-17
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, July 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Death Anniversary of U Tirot Sing/Harela. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-08-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-08-25
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Janmashtami (Vaishnava) (Shravan Vad-8)/Krishna Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-10-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-02
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahatma Gandhi’s Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-10-08
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-08
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-10-09
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-09
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dussehra (Durga Puja)/Vijaya Dashami/Maha Dashami/Mahanavami/Aayud Pooja. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-10-29
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-29
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Diwali/Dussehra (Deepavali)/Laxmi Puja. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-11-12
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-11-12
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, November 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Wangala Festival. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-11-23
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-11-23
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, November 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Seng Kut Snem. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-12-18
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-18
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Death Anniversary of U SoSo Tham. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-12-24
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-24
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas Eve. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-12-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-25
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas Day. The legend may contain occasions specific to other offices."
+  - id: bank-shillong-2027-12-30
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-ml
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-30
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Shillong regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Death Anniversary of U Kiang Nongbah/Losoong / Namsoong. The legend may contain occasions specific to other offices."
+source:
+  url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+  publisher: Reserve Bank of India
+  retrieved_at: 2026-12-20
+  note: All twelve months selected separately for 2027; Shillong regional office row. Empty rows mean no matrix entries available in the retrieved snapshot.

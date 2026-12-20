@@ -1,0 +1,384 @@
+office: jammu
+name: Jammu
+region: in-jk
+year: 2026
+holidays:
+  - id: bank-jammu-2026-01-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-01-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Republic Day. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-03-04
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-04
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-03-13
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-13
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Chapchar Kut/Jumat-ul-Vida. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-03-17
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-17
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Shab-I-Qadr. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-03-19
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-19
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-03-21
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-21
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-04-01
+    names:
+      en: Annual closing of bank accounts
+      ta: வங்கிக் கணக்குகள் ஆண்டு முடிவு
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-01
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Jammu regional office. Banks’ Closing of Accounts. Date legend across offices: To enable to Banks to close their yearly accounts. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-04-14
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-14
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-05-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-01
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-05-27
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-27
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Eid-UI-Adha-(Bakri-Eid)/Id-ul-Zuha. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-05-28
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-28
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Bakri ID (Id-Uz-Zuha). The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-06-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-06-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, June 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Muharram (Yaom-EShahadath)/Last Day of Moharam/Ashoora. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-08-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-15
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Independence Day/Parsi New Year (Shahenshahi). The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-08-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-08-28
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-28
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-09-04
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-09-04
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, September 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-09-23
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-09-23
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, September 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Birthday of Maharaja Hari Singh Ji. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-10-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-02
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahatma Gandhi Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-10-20
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-20
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-10-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Laxmi Puja/Accession Day/Maharishi Valmiki’s Birthday. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-11-24
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-11-24
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, November 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Guru Nanak Jayanti/Karthika Purnima/Rahas Purnima. The legend may contain occasions specific to other offices."
+  - id: bank-jammu-2026-12-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-jk
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-12-25
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2026, Jammu regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas. The legend may contain occasions specific to other offices."
+source:
+  url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+  publisher: Reserve Bank of India
+  retrieved_at: 2026-12-20
+  note: All twelve months selected separately for 2026; Jammu regional office row. Empty rows mean no matrix entries available in the retrieved snapshot.

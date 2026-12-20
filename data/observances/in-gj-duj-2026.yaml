@@ -1,0 +1,17 @@
+id: in-gj-duj-2026
+names:
+  en: Bhai Dooj / Chitragupta Jayanti
+  ta: பாய் தூஜ் / சித்திரகுப்தர் ஜெயந்தி
+category: regional
+scope:
+  - in-gj
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-11-11
+status: confirmed
+sources:
+  - url: https://schoolreg.gseb.org/Instructions/general_holidays_2026.pdf
+    publisher: Government of Gujarat
+    retrieved_at: 2026-12-20
+    note: GAD notification GS/22/2025/JSR/2025/509/GH, Part I, state government offices and specified public bodies. Official board copy. Excludes Sunday observances not notified. Check amendments.

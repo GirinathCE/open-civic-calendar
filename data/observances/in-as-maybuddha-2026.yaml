@@ -1,0 +1,17 @@
+id: in-as-maybuddha-2026
+names:
+  en: May Day / Buddha Purnima
+  ta: மே தினம் / புத்த பூர்ணிமா
+category: regional
+scope:
+  - in-as
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-05-01
+status: confirmed
+sources:
+  - url: https://gad.assam.gov.in/sites/default/files/public_utility/Holiday%20List%20%2C%202026.pdf
+    publisher: Government of Assam
+    retrieved_at: 2026-12-20
+    note: GAD notification 221561/440, paragraph 1, state offices and revenue and magisterial courts. Check amendments.

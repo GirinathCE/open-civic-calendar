@@ -1,0 +1,333 @@
+office: imphal
+name: Imphal
+region: in-mn
+year: 2026
+holidays:
+  - id: bank-imphal-2026-01-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-01-01
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: New Year’s Day/Gaan-Ngai. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-01-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-01-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Republic Day. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-03-04
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-04
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dol Jatra. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-03-19
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-19
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Gudhi Padwa/Ugadi Festival/Telugu New Year's Day/Sajibu Nongmapanba (Cheiraoba)/1st Navratra. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-03-21
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-21
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Ramzan-Id (Id-Ul-Fitr) (Shawal-1)/Khutub-E-Ramzan/Sarhul. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-04-01
+    names:
+      en: Annual closing of bank accounts
+      ta: வங்கிக் கணக்குகள் ஆண்டு முடிவு
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-01
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Imphal regional office. Banks’ Closing of Accounts. Date legend across offices: To enable to Banks to close their yearly accounts. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-04-03
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-03
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Good Friday. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-04-14
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-14
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-05-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-01
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-05-28
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-28
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Bakri ID (Id-Uz-Zuha). The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-07-16
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-07-16
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, July 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Ratha Yatra/Kang (Rathajatra)/Harela. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-08-13
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-13
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Patriot’s Day. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-08-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-15
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Independence Day/Parsi New Year (Shahenshahi). The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-08-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-10-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-02
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahatma Gandhi Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-10-19
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-19
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-11-09
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-11-09
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, November 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Diwali/Laxmi Puja (Deepawali)/Govardhan Pooja/Vishwakarma Day. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-11-11
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-11-11
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, November 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Laxmi Puja (Deepawali)/Ningol Chakkouba/Bhratridwitiya/Bhaidooj/Chitragupt Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-imphal-2026-12-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mn
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-12-25
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2026, Imphal regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas. The legend may contain occasions specific to other offices."
+source:
+  url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+  publisher: Reserve Bank of India
+  retrieved_at: 2026-12-20
+  note: All twelve months selected separately for 2026; Imphal regional office row. Empty rows mean no matrix entries available in the retrieved snapshot.

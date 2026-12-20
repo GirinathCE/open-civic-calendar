@@ -1,0 +1,17 @@
+id: in-tr-bakrid-2026
+names:
+  en: Bakrid
+  ta: பக்ரீத்
+category: regional
+scope:
+  - in-tr
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-05-28
+status: confirmed
+sources:
+  - url: https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26632
+    publisher: Government of Tripura
+    retrieved_at: 2026-12-20
+    note: High Court notification F.42(1)-HC/2026/13317, district and subordinate judiciary, citing state notification 420 of 25 May. Replaces 27 May.

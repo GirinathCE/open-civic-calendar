@@ -1,0 +1,418 @@
+office: thiruvananthapuram
+name: Thiruvananthapuram
+region: in-kl
+year: 2026
+holidays:
+  - id: bank-thiruvananthapuram-2026-01-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-01-02
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: New Year Celebration/Mannam Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-01-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-01-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Republic Day. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-03-03
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-03
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Holi (Second Day)/Dol Jatra/Dhulandi/Holika Dahan/Attukal Pongala. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-03-20
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-03-20
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Eid-Ul-Fitr (Ramzan). The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-04-01
+    names:
+      en: Annual closing of bank accounts
+      ta: வங்கிக் கணக்குகள் ஆண்டு முடிவு
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-01
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Thiruvananthapuram regional office. Banks’ Closing of Accounts. Date legend across offices: To enable to Banks to close their yearly accounts. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-04-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-02
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Maundy Thursday. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-04-03
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-03
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Good Friday. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-04-09
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-09
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: General Election to Kerala Legislative Assembly 2026. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-04-14
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-14
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dr. Babasaheb Ambedkar Jayanti/Maha Vishuva Sankranti/Biju/Buisu Festival/Tamil New Year's Day/Bohag Bihu/Cheiraoba/Baisakhi. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-04-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-04-15
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu/Himachal Day. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-05-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-01
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Maharashtra Din/Buddha Pournima/May Day (Labour Day)/Birth Anniversary of Pandit Raghunath Murmu. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-05-27
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-27
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Eid-UI-Adha-(Bakri-Eid)/Id-ul-Zuha. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-05-28
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-05-28
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Bakri ID (Id-Uz-Zuha). The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-08-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-15
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Independence Day/Parsi New Year (Shahenshahi). The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-08-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-25
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: First Onam/Milad-i-Sherif (Birthday of Prophet Muhammed). The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-08-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-26
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Id-E-Milad/Baravafat/Milad-un-Nabi (Birthday of Prophet Mohammad)/Thiruvonam. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-08-28
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-08-28
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, August 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Raksha Bandhan/Pang-Lhabsol/Friday following Eid-i-Milad-ul-Nabi/Sree Narayana Guru Jayanthi/Ayyankali Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-09-04
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-09-04
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, September 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Janmashtami (Vaishnva) (Shravan Vad-8)/Krishna Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-09-21
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-09-21
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, September 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Janmotsav of Srimanta Sankardeva/Sree Narayana Guru Samadhi. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-10-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-02
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahatma Gandhi Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-10-19
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-19
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dussehra (Mahashtami)/Maha Navami/Ayutha Pooja/Durga Puja/Vijaya Dashomi/Durga Ashtami. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-10-20
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-20
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Dasara/Dusshera (Vijaya Dashmi) (Aaso sud-10)/Maha Navami, Ayudhapooja/Durga Puja. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-10-21
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-10-21
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Vijaya Dasami/Durga Puja (Dasain)/Maha Dashami. The legend may contain occasions specific to other offices."
+  - id: bank-thiruvananthapuram-2026-12-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-kl
+    rule:
+      type: explicit
+      dates:
+        "2026": 2026-12-25
+    status: confirmed
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2026, Thiruvananthapuram regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas. The legend may contain occasions specific to other offices."
+source:
+  url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+  publisher: Reserve Bank of India
+  retrieved_at: 2026-12-20
+  note: All twelve months selected separately for 2026; Thiruvananthapuram regional office row. Empty rows mean no matrix entries available in the retrieved snapshot.

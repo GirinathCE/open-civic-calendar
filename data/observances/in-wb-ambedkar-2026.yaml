@@ -1,0 +1,17 @@
+id: in-wb-ambedkar-2026
+names:
+  en: Dr B. R. Ambedkar Jayanti
+  ta: அம்பேத்கர் பிறந்த நாள்
+category: public-holiday
+scope:
+  - in-wb
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-04-14
+status: confirmed
+sources:
+  - url: https://finance.wb.gov.in/writereaddata/4188-F%28P2%29.pdf
+    publisher: Government of West Bengal
+    retrieved_at: 2026-12-20
+    note: Finance notification 4188-F(P2), List I, NI Act public holidays. Check subsequent amendments.

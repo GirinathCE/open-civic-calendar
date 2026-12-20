@@ -1,4 +1,5 @@
 import {readFileSync} from 'node:fs'
+import {runInNewContext} from 'node:vm'
 import assert from 'node:assert/strict'
 const read=p=>readFileSync('dist/site/'+p,'utf8')
 const data=p=>JSON.parse(read('api/v1/'+p+'.json'))
@@ -87,3 +88,86 @@ for(const {id} of regions){
  }
 }
 console.log('Verified 74 regional JSON files and 259 feeds')
+
+const {offices}=data('bank-offices')
+assert.equal(offices.length,34)
+let matrices=0,empty2027=0
+for(const office of offices){
+ let all=[]
+ for(const year of [2026,2027]){
+  const file=data(year+'/banks/'+office.id)
+  assert.equal(file.region,office.region)
+  assert.equal(file.office,office.id)
+  assert.equal(file.partial,true)
+  assert.equal(file.matrixAvailable,file.matrixCount>0)
+  assert.equal(file.holidays.length,file.matrixCount+24)
+  assert.equal(new Set(file.holidays.map(h=>h.observanceId)).size,file.holidays.length)
+  assert(file.holidays.every((h,i,a)=>h.category==='bank-holiday'&&h.sources.length&&(!i||a[i-1].date<=h.date)))
+  const weekend=file.holidays.filter(h=>h.observanceId.startsWith('bank-saturday-'))
+  assert.equal(weekend.length,24)
+  for(const h of weekend){
+    const day=new Date(h.date+'T00:00:00Z')
+    assert.equal(day.getUTCDay(),6)
+    assert([2,4].includes(Math.ceil(day.getUTCDate()/7)))
+  }
+  for(const h of file.holidays){
+   const record=data('observances/'+h.observanceId)
+   assert.equal(record.rule.dates[year],h.date)
+   assert.deepEqual(record.sources,h.sources)
+  }
+  if(year===2027&&!file.matrixAvailable)empty2027++
+  matrices+=file.matrixCount
+  const civic=data(year+'/regions/'+office.region)
+  assert(civic.holidays.every(h=>!h.observanceId.startsWith('bank-')))
+  all.push(...file.holidays)
+ }
+ const feed=read('feeds/banks/'+office.id+'.ics')
+ assert.equal(feed.match(/BEGIN:VEVENT/g)?.length??0,all.length)
+ assert.equal(feed.match(/STATUS:TENTATIVE/g)?.length??0,all.filter(h=>h.status!=='confirmed').length)
+ assert(feed.endsWith('END:VCALENDAR\r\n'))
+ assert(feed.split('\r\n').every(l=>Buffer.byteLength(l)<=75))
+}
+assert.equal(matrices,data('meta').bankMatrixCount)
+assert.equal(empty2027,7)
+assert.equal(data('meta').bankWeekendCount,48)
+assert.equal(data('2026/banks/chennai').holidays.find(h=>h.date==='2026-04-01')?.names.en,'Annual closing of bank accounts')
+assert.equal(data('2026/regions/in-mz').holidays.find(h=>h.observanceId.includes('bakrid'))?.date,'2026-05-28')
+assert.equal(data('2026/regions/in-wb').holidays.find(h=>h.observanceId.includes('bakrid'))?.date,'2026-05-28')
+assert.equal(data('2026/regions/in-as').holidays.find(h=>h.observanceId==='in-as-bihu-2026')?.date,'2026-04-14')
+assert(data('2026/regions/in-sk').holidays.filter(h=>h.regions!=='national').every(h=>h.category==='bank-holiday'))
+console.log('Verified 68 RBI office-year JSON files and 34 bank feeds')
+
+const html=read('index.html')
+const js=html.match(/<script>([\s\S]+)<\/script>/)[1]
+class Element {
+ constructor(){this.value='';this.children=[];this.textContent='';this.clicked=false}
+ add(c){this.children.push(c)}
+ append(c){this.children.push(c)}
+ replaceChildren(){this.children=[]}
+ click(){this.clicked=true}
+}
+const els=Object.fromEntries(['region','year','mode','region-label','list','status','heading','save'].map(id=>[id,new Element()]))
+els.year.value='2027';els.mode.value='civic'
+let lastLink,blob
+runInNewContext(js,{
+ document:{getElementById:id=>els[id],createElement:tag=>{const e=new Element();if(tag==='a')lastLink=e;return e}},
+ Option:function(text,value){this.text=text;this.value=value},
+ URL:{createObjectURL:v=>{blob=v;return 'blob:example'},revokeObjectURL:()=>{}},
+ Blob,setTimeout:fn=>fn(),Date,String,console
+})
+assert.equal(els.region.value,'in-tn')
+assert.equal(els.region.children.length,37)
+assert.equal(els.list.children.length,24)
+els.mode.value='bank';els.mode.onchange()
+assert.equal(els.region.children.length,34)
+assert.equal(els.region.value,'chennai')
+assert(els.status.textContent.includes('RBI Chennai office'))
+els.region.value='mumbai';els.region.onchange()
+assert(els.status.textContent.includes('No listed dates'))
+assert.equal(els.list.children.length,24)
+els.save.onclick()
+assert.equal(lastLink.download,'bank-mumbai.ics')
+assert(lastLink.clicked);assert(blob.size>0)
+els.mode.value='civic';els.mode.onchange()
+assert.equal(els.region.value,'in-tn');assert.equal(els.list.children.length,24)
+console.log('Offline explorer switching and ICS download passed')

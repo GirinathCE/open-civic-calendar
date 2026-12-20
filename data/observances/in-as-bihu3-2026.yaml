@@ -1,0 +1,17 @@
+id: in-as-bihu3-2026
+names:
+  en: Bohag Bihu (third day)
+  ta: போஹாக் பிஹு (மூன்றாம் நாள்)
+category: regional
+scope:
+  - in-as
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-04-16
+status: confirmed
+sources:
+  - url: https://gad.assam.gov.in/sites/default/files/public_utility/Holiday%20List%20%2C%202026.pdf
+    publisher: Government of Assam
+    retrieved_at: 2026-12-20
+    note: GAD notification 221561/440, paragraph 1, state offices and revenue and magisterial courts. Check amendments.

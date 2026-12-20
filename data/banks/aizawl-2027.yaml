@@ -1,0 +1,418 @@
+office: aizawl
+name: Aizawl
+region: in-mz
+year: 2027
+holidays:
+  - id: bank-aizawl-2027-01-01
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-01
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: New Year’s Day. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-01-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-02
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: New Year’s Day Celebration/Mannam Jayanthi. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-01-11
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-11
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Missionary Day. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-01-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-01-26
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, January 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Republic Day. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-02-20
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-02-20
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, February 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: State Day/Statehood Day/Sant Ravidas Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-03-05
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-05
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Chapchar Kut. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-03-10
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-10
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Ramjan-Eid (Eid-Ul-Fitr) (1st Shawaal)/Id-ul-Fitr/Khutub-E-Ramzan. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-03-23
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-23
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Holi/Holi 2nd Day – Dhuleti/Yaosang 2nd Day/Dhulandi. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-03-26
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-03-26
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, March 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Good Friday. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-04-01
+    names:
+      en: Annual closing of bank accounts
+      ta: வங்கிக் கணக்குகள் ஆண்டு முடிவு
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-04-01
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2027, Aizawl regional office. Banks’ Closing of Accounts. Date legend across offices: Yearly Closing of Banks Account. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-04-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-04-15
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, April 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Shree Ram Navmi (Chalte Rasain)/Himachal Day/Bengali New Year’s Day (Nababarsha)/Bohag Bihu/Vishu. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-05-17
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-05-17
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Id-ul-Zuha/Bakri-Eid (Eid-Ul-Adha). The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-05-20
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-05-20
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, May 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Buddha Purnima/Birth Anniversary of Pandit Raghunath Murmu. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-06-15
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-06-15
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, June 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: YMA Day/Raja Sankranti/Muharram (Yaom-E-Shahadath)/10th Moharam. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-06-30
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-06-30
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, June 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Remna Ni. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-07-06
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-07-06
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, July 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: MHIP Day/Birthday of Dr. Syama Prasad Mookerjee. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-10-02
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-02
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Mahatma Gandhi’s Jayanti. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-10-08
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-08
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Durga Ashtami/Dussehra (Durga Puja)/Maha Navami/Ayutha Pooja. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-10-29
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-10-29
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, October 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Diwali/Dussehra (Deepavali)/Laxmi Puja. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-12-24
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-24
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas Eve. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-12-25
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-25
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas Day. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-12-27
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-27
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas Celebration. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-12-28
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-28
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: Christmas Celebration. The legend may contain occasions specific to other offices."
+  - id: bank-aizawl-2027-12-31
+    names:
+      en: Bank holiday
+      ta: வங்கி விடுமுறை
+    category: bank-holiday
+    scope:
+      - in-mz
+    rule:
+      type: explicit
+      dates:
+        "2027": 2027-12-31
+    status: expected
+    sources:
+      - url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+        publisher: Reserve Bank of India
+        retrieved_at: 2026-12-20
+        note: "RBI Holiday Matrix, December 2027, Aizawl regional office. Holiday under Negotiable Instruments Act. Date legend across offices: New Year's Eve/Losoong / Namsoong. The legend may contain occasions specific to other offices."
+source:
+  url: https://www.rbi.org.in/Scripts/HolidayMatrixDisplay.aspx
+  publisher: Reserve Bank of India
+  retrieved_at: 2026-12-20
+  note: All twelve months selected separately for 2027; Aizawl regional office row. Empty rows mean no matrix entries available in the retrieved snapshot.

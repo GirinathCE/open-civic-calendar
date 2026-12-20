@@ -1,3 +1,4 @@
+import { readBankData } from './banks.js'
 import fs from 'node:fs'
 import {parse} from 'yaml'
 import {RegionSchema,ObservanceSchema} from '../packages/core/src/index.js'
@@ -31,3 +32,6 @@ for(const h of records){
  if(h.rule.type==='explicit'&&Object.keys(h.rule.dates).some(y=>!['2026','2027'].includes(y)))throw Error(h.id)
 }
 console.log('Validated',regions.length,'regions and',records.length,'observances')
+
+const bankData = readBankData(regions.map(r=>r.id))
+console.log('Validated',bankData.offices.length,'bank offices and',bankData.schedules.reduce((n,s)=>n+s.holidays.length,0)+bankData.weekends.length,'bank records')
