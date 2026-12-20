@@ -1,7 +1,6 @@
 id: in-tn
-names:
-  en: Tamil Nadu
-  ta: தமிழ்நாடு
+names: {en: Tamil Nadu, ta: தமிழ்நாடு}
+kind: state
 parent: in
-iso_3166_2: IN-TN
 timezone: Asia/Kolkata
+iso_3166_2: IN-TN

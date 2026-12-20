@@ -1,0 +1,11 @@
+id: in-py-pongal-2026
+names: {"en":"Pongal","ta":"பொங்கல்"}
+category: regional
+scope: [in-py]
+rule: {"type":"explicit","dates":{"2026":"2026-01-15"}}
+status: confirmed
+sources:
+  - url: "https://py.gov.in/sites/default/files/listofholidays-2026.pdf.pdf#page=2"
+    publisher: Government of Puducherry
+    retrieved_at: "2026-12-20"
+    note: "Puducherry and Karaikal regions only"

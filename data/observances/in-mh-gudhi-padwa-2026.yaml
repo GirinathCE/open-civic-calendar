@@ -1,0 +1,11 @@
+id: in-mh-gudhi-padwa-2026
+names: {"en":"Gudhi Padwa","ta":"குடி பட்வா"}
+category: regional
+scope: [in-mh]
+rule: {"type":"explicit","dates":{"2026":"2026-03-19"}}
+status: confirmed
+sources:
+  - url: "https://maharashtra.gov.in/site/Upload/pdf/Public-Holiday-2026.pdf#page=5"
+    publisher: Government of Maharashtra
+    retrieved_at: "2026-12-20"
+    note: "Gazette public holiday list"

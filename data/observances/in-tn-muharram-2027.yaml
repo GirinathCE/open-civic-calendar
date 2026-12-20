@@ -1,0 +1,11 @@
+id: in-tn-muharram-2027
+names: {"en":"Muharram","ta":"மொகரம்"}
+category: public-holiday
+scope: [in-tn]
+rule: {"type":"explicit","dates":{"2027":"2027-06-15"}}
+status: confirmed
+sources:
+  - url: "https://stationeryprinting.tn.gov.in/extraordinary/2026/437_Ex_II_1_2026.pdf"
+    publisher: Government of Tamil Nadu
+    retrieved_at: "2026-12-20"
+    note: "G.O. Ms. 613, Annexure, pages 1-2. Check subsequent amendments."

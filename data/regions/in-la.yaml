@@ -1,0 +1,6 @@
+id: in-la
+names: {en: Ladakh, ta: லடாக்}
+kind: union-territory
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-LA

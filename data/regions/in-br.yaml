@@ -1,0 +1,6 @@
+id: in-br
+names: {en: Bihar, ta: பீகார்}
+kind: state
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-BR

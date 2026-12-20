@@ -1,0 +1,6 @@
+id: in-ga
+names: {en: Goa, ta: கோவா}
+kind: state
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-GA

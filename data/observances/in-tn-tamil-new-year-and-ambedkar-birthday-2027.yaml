@@ -1,0 +1,11 @@
+id: in-tn-tamil-new-year-and-ambedkar-birthday-2027
+names: {"en":"Tamil New Year and Ambedkar Birthday","ta":"தமிழ்ப் புத்தாண்டு மற்றும் அம்பேத்கர் பிறந்த நாள்"}
+category: public-holiday
+scope: [in-tn]
+rule: {"type":"explicit","dates":{"2027":"2027-04-14"}}
+status: confirmed
+sources:
+  - url: "https://stationeryprinting.tn.gov.in/extraordinary/2026/437_Ex_II_1_2026.pdf"
+    publisher: Government of Tamil Nadu
+    retrieved_at: "2026-12-20"
+    note: "G.O. Ms. 613, Annexure, pages 1-2. Check subsequent amendments."

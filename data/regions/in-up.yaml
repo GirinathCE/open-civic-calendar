@@ -1,0 +1,6 @@
+id: in-up
+names: {en: Uttar Pradesh, ta: உத்தரப் பிரதேசம்}
+kind: state
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-UP

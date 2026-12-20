@@ -1,0 +1,6 @@
+id: in-mp
+names: {en: Madhya Pradesh, ta: மத்தியப் பிரதேசம்}
+kind: state
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-MP

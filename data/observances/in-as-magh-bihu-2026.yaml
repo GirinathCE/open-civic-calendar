@@ -1,0 +1,11 @@
+id: in-as-magh-bihu-2026
+names: {"en":"Magh Bihu","ta":"மாக் பிஹு"}
+category: regional
+scope: [in-as]
+rule: {"type":"explicit","dates":{"2026":"2026-01-14"}}
+status: confirmed
+sources:
+  - url: "https://gad.assam.gov.in/sites/default/files/public_utility/Holiday%20List%20%2C%202026.pdf#page=2"
+    publisher: Government of Assam
+    retrieved_at: "2026-12-20"
+    note: "General Administration holiday list"

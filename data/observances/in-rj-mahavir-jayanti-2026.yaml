@@ -1,0 +1,11 @@
+id: in-rj-mahavir-jayanti-2026
+names: {"en":"Mahavir Jayanti","ta":"மகாவீர் ஜெயந்தி"}
+category: regional
+scope: [in-rj]
+rule: {"type":"explicit","dates":{"2026":"2026-03-31"}}
+status: confirmed
+sources:
+  - url: "https://finance.rajasthan.gov.in/PDFDOCS/WM/14746.pdf#page=1"
+    publisher: Government of Rajasthan
+    retrieved_at: "2026-12-20"
+    note: "Negotiable Instruments Act schedule"

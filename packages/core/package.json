@@ -1,12 +1,1 @@
-{
-  "name": "@open-civic-calendar/core",
-  "version": "0.1.0",
-  "private": true,
-  "type": "module",
-  "exports": {
-    ".": "./src/index.ts"
-  },
-  "dependencies": {
-    "zod": "^3.23.8"
-  }
-}
+{"name":"@open-civic-calendar/core","private":true,"type":"module","dependencies":{"zod":"^3.25.76"}}

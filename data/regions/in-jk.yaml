@@ -1,0 +1,6 @@
+id: in-jk
+names: {en: Jammu and Kashmir, ta: ஜம்மு காஷ்மீர்}
+kind: union-territory
+parent: in
+timezone: Asia/Kolkata
+iso_3166_2: IN-JK

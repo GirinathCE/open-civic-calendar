@@ -1,0 +1,11 @@
+id: in-od-utkal-divas-2026
+names: {"en":"Utkal Divas","ta":"உத்கல் தினம்"}
+category: regional
+scope: [in-od]
+rule: {"type":"explicit","dates":{"2026":"2026-04-01"}}
+status: confirmed
+sources:
+  - url: "https://revenue.odisha.gov.in/sites/default/files/2025-11/42428.pdf#page=3"
+    publisher: Government of Odisha
+    retrieved_at: "2026-12-20"
+    note: "State government offices"

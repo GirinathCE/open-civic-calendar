@@ -1,0 +1,11 @@
+id: in-br-bihar-divas-2026
+names: {"en":"Bihar Divas","ta":"பீகார் தினம்"}
+category: regional
+scope: [in-br]
+rule: {"type":"explicit","dates":{"2026":"2026-03-22"}}
+status: confirmed
+sources:
+  - url: "https://gmc.bihar.gov.in/Home/DownloadDocument/5#page=1"
+    publisher: Government of Bihar
+    retrieved_at: "2026-12-20"
+    note: "State offices and revenue courts"
