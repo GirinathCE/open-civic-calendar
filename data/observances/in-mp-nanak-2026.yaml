@@ -1,0 +1,17 @@
+id: in-mp-nanak-2026
+names:
+  en: Guru Nanak Jayanti
+  ta: குரு நானக் பிறந்த நாள்
+category: regional
+scope:
+  - in-mp
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-11-24
+status: confirmed
+sources:
+  - url: https://www.mpctab.mp.gov.in/holidays
+    publisher: Madhya Pradesh Commercial Tax Appellate Board
+    retrieved_at: 2026-12-20
+    note: State schedule reproduced by the Commercial Tax Appellate Board. Optional leave excluded.

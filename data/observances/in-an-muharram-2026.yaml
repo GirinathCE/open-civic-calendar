@@ -1,0 +1,17 @@
+id: in-an-muharram-2026
+names:
+  en: Muharram
+  ta: மொகரம்
+category: public-holiday
+scope:
+  - in-an
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-06-26
+status: expected
+sources:
+  - url: https://cdnbbsr.s3waas.gov.in/s3ec02721e7285b298cde5b3d0c973ed8d/uploads/2026/06/2026062296.pdf
+    publisher: Administration of Andaman and Nicobar Islands
+    retrieved_at: 2026-12-20
+    note: Gazette No. 95, notification 90/2025. Check subsequent amendments. Scheduled date subject to lunar confirmation.

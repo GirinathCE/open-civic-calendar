@@ -1,11 +1,17 @@
 id: in-tn-pongal-2026
-names: {"en":"Pongal","ta":"பொங்கல்"}
-category: regional
-scope: [in-tn]
-rule: {"type":"explicit","dates":{"2026":"2026-01-15"}}
+names:
+  en: Pongal
+  ta: பொங்கல்
+category: public-holiday
+scope:
+  - in-tn
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-01-15
 status: confirmed
 sources:
-  - url: "https://stationeryprinting.tn.gov.in/gazette/2025/51_VI_1_2025.pdf#page=3"
+  - url: https://www.stationeryprinting.tn.gov.in/extraordinary/2025/721_Ex_II_1_2025.pdf
     publisher: Government of Tamil Nadu
-    retrieved_at: "2026-12-20"
-    note: "Court calendar only"
+    retrieved_at: 2026-12-20
+    note: G.O. Ms. 708, 11 November 2025, public holiday annexure.

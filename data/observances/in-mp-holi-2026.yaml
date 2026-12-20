@@ -1,0 +1,17 @@
+id: in-mp-holi-2026
+names:
+  en: Holi
+  ta: ஹோலி
+category: regional
+scope:
+  - in-mp
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-03-03
+status: confirmed
+sources:
+  - url: https://www.mpctab.mp.gov.in/holidays
+    publisher: Madhya Pradesh Commercial Tax Appellate Board
+    retrieved_at: 2026-12-20
+    note: State schedule reproduced by the Commercial Tax Appellate Board. Optional leave excluded.

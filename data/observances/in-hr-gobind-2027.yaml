@@ -1,0 +1,17 @@
+id: in-hr-gobind-2027
+names:
+  en: Guru Gobind Singh Jayanti
+  ta: குரு கோபிந்த் சிங் பிறந்த நாள்
+category: regional
+scope:
+  - in-hr
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-01-15
+status: confirmed
+sources:
+  - url: https://csharyana.gov.in/wp-content/uploads/2026/12/Declaration-of-Holidays.pdf#page=1
+    publisher: Human Resources Department, Government of Haryana
+    retrieved_at: 2026-12-20
+    note: Schedule I, Haryana government public offices.

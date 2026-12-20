@@ -1,0 +1,17 @@
+id: in-dh-friday-2026
+names:
+  en: Good Friday
+  ta: புனித வெள்ளி
+category: regional
+scope:
+  - in-dh
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-04-03
+status: confirmed
+sources:
+  - url: https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2025/12/202512241352239707.pdf
+    publisher: Administration of Dadra and Nagar Haveli and Daman and Diu
+    retrieved_at: 2026-12-20
+    note: Part I, UT government offices.

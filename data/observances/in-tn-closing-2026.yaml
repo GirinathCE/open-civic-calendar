@@ -1,0 +1,17 @@
+id: in-tn-closing-2026
+names:
+  en: Annual closing of bank accounts
+  ta: வங்கிக் கணக்குகள் ஆண்டு முடிவு
+category: bank-holiday
+scope:
+  - in-tn
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-04-01
+status: confirmed
+sources:
+  - url: https://www.stationeryprinting.tn.gov.in/extraordinary/2025/721_Ex_II_1_2025.pdf
+    publisher: Government of Tamil Nadu
+    retrieved_at: 2026-12-20
+    note: Commercial and co-operative banks in Tamil Nadu only.

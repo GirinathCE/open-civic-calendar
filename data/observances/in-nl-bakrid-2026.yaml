@@ -1,0 +1,17 @@
+id: in-nl-bakrid-2026
+names:
+  en: Bakrid
+  ta: பக்ரீத்
+category: regional
+scope:
+  - in-nl
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-05-28
+status: confirmed
+sources:
+  - url: https://ipr.nagaland.gov.in/HOME-DEPARTMENT-NOTIFIES-ON-HOLIDAYS
+    publisher: Government of Nagaland
+    retrieved_at: 2026-12-20
+    note: Home Department amendment for state offices. Supersedes 27 May.

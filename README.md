@@ -1,6 +1,6 @@
 # Open Civic Calendar • India edition
 
-Standalone candidate for Girinath R's open-civic-calendar. The archive contains a complete buildable distribution adapted from the public project's generator interfaces. It is a separate working copy. Compare against main before integrating. Preserve existing community files, licenses, unmerged work and any additional reviewed data. Do not combine duplicate observance IDs.
+Open Civic Calendar provides source-cited Indian holiday records as static JSON, calendar feeds and a TypeScript SDK. Maintained by Girinath R.
 
 ## Start on Windows
 
@@ -16,9 +16,9 @@ The build runs validation, strict type checks, Vitest, JSON generation, ICS gene
 
 ## Coverage and interpretation
 
-See COVERAGE.md for the 2026 and 2027 snapshot. India plus 28 states and eight union territories use Asia/Kolkata. IN-CG, IN-OD, IN-TS and IN-UK use updated ISO codes. English and Tamil display labels are provided. Check names with local speakers before an official release.
+See [the coverage table](COVERAGE.md) for the 2026 and 2027 snapshot. India plus 28 states and eight union territories use Asia/Kolkata. IN-CG, IN-OD, IN-TS and IN-UK use updated ISO codes. English and Tamil display labels are provided. Check names with local speakers before an official release.
 
-National dates are Republic Day, Independence Day and Gandhi Jayanti. Regional dates may only apply to a specific institution or district. Read the note before using an event. The 2026 Tamil Nadu entries refer to the court calendar, and Puducherry Pongal covers Puducherry and Karaikal. The 2027 Tamil Nadu schedule includes a bank-only entry and two events on 15 August. Weekend entries do not imply substitute leave. The observed flag means present on the listed date. A published schedule may be amended.
+National dates are Republic Day, Independence Day and Gandhi Jayanti. Regional dates may only apply to a specific institution or district. Read the note before using an event. Tamil Nadu uses state holiday orders for both years. April 1 is bank-only. Puducherry Pongal covers Puducherry and Karaikal. The 2027 Tamil Nadu schedule includes a bank-only entry and two events on 15 August. Weekend entries do not imply substitute leave. The observed flag means present on the listed date. A published schedule may be amended.
 
 The data is partial and cannot determine business days, school attendance, branch closures or payroll obligations. No local entries means unknown local coverage. National dates are included once per jurisdiction. The all-India aggregate holidays.json includes regional entries from every jurisdiction. Use regions/in.json for national-only results. IDs for explicit regional records include their source year.
 

@@ -1,0 +1,17 @@
+id: in-mp-chhatrasal-2026
+names:
+  en: Maharana Pratap and Chhatrasal Jayanti
+  ta: மகாராணா பிரதாப் மற்றும் சத்ரசால் பிறந்த நாள்
+category: regional
+scope:
+  - in-mp
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-06-17
+status: confirmed
+sources:
+  - url: https://www.mpctab.mp.gov.in/holidays
+    publisher: Madhya Pradesh Commercial Tax Appellate Board
+    retrieved_at: 2026-12-20
+    note: State schedule reproduced by the Commercial Tax Appellate Board. Optional leave excluded.

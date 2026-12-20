@@ -1,0 +1,17 @@
+id: in-hp-bakrid-2027
+names:
+  en: Bakrid
+  ta: பக்ரீத்
+category: regional
+scope:
+  - in-hp
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-05-17
+status: confirmed
+sources:
+  - url: https://www.rajpatra.hp.gov.in/OPENFILE1.aspx?ID=185%2FGAZETTE%2F2026-03%2F12%2F2026+&etype=SPECIAL
+    publisher: Government of Himachal Pradesh
+    retrieved_at: 2026-12-20
+    note: Gazette of 3 December 2026, Annexure I, gazetted holidays.

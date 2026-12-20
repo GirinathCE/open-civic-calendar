@@ -1,0 +1,17 @@
+id: in-dh-rakhi-2027
+names:
+  en: Raksha Bandhan
+  ta: ரக்ஷா பந்தன்
+category: regional
+scope:
+  - in-dh
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-08-17
+status: confirmed
+sources:
+  - url: https://cdn.s3waas.gov.in/s35878a7ab84fb43402106c575658472fa/uploads/2026/11/17951536091567.pdf
+    publisher: Administration of Dadra and Nagar Haveli and Daman and Diu
+    retrieved_at: 2026-12-20
+    note: Part I, UT government offices.

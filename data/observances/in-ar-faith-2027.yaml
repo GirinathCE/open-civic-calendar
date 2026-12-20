@@ -1,0 +1,17 @@
+id: in-ar-faith-2027
+names:
+  en: Indigenous Faith Day
+  ta: பூர்வகுடி நம்பிக்கை தினம்
+category: regional
+scope:
+  - in-ar
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-12-01
+status: confirmed
+sources:
+  - url: https://cdn.s3waas.gov.in/s38e296a067a37563370ded05f5a3bf3ec/uploads/2026/10/17925701818657.pdf
+    publisher: Government of Arunachal Pradesh
+    retrieved_at: 2026-12-20
+    note: Gazetted holidays, Annexure I.

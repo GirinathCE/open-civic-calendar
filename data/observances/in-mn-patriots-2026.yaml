@@ -1,0 +1,17 @@
+id: in-mn-patriots-2026
+names:
+  en: Patriots' Day
+  ta: தேசபக்தர்கள் தினம்
+category: regional
+scope:
+  - in-mn
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-08-13
+status: confirmed
+sources:
+  - url: https://cdn.s3waas.gov.in/s36e2713a6efee97bacb63e52c54f0ada0/uploads/2025/12/17670981159969.pdf
+    publisher: Government of Manipur
+    retrieved_at: 2026-12-20
+    note: Annexure I, general holidays for state offices.

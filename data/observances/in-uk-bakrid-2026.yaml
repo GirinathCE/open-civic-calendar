@@ -1,0 +1,17 @@
+id: in-uk-bakrid-2026
+names:
+  en: Bakrid
+  ta: பக்ரீத்
+category: regional
+scope:
+  - in-uk
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-05-28
+status: confirmed
+sources:
+  - url: https://surveyofindia.gov.in/UserFiles/files/CG-774.pdf#page=2
+    publisher: Government of Uttarakhand
+    retrieved_at: 2026-12-20
+    note: State notification 753, 26 May 2026. Supersedes 27 May.

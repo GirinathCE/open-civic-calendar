@@ -1,0 +1,17 @@
+id: in-mn-milad-2027
+names:
+  en: Milad-un-Nabi
+  ta: மிலாதுன் நபி
+category: regional
+scope:
+  - in-mn
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-08-15
+status: expected
+sources:
+  - url: https://egazettemanipur.mn.gov.in/OPENFILE1.aspx?ID=243%2FEG%2F2026-27%2F27-10-2026+%28E.G.%29+&etype=SPECIAL
+    publisher: Government of Manipur
+    retrieved_at: 2026-12-20
+    note: Annexure I, general holidays for state offices. Scheduled date subject to lunar confirmation.

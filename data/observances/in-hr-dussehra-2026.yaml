@@ -1,0 +1,17 @@
+id: in-hr-dussehra-2026
+names:
+  en: Dussehra
+  ta: தசரா
+category: regional
+scope:
+  - in-hr
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-10-20
+status: confirmed
+sources:
+  - url: https://csharyana.gov.in/WriteReadData/Instructions/Human-Resources-I/15689.pdf#page=1
+    publisher: Human Resources Department, Government of Haryana
+    retrieved_at: 2026-12-20
+    note: Schedule I, Haryana government public offices.

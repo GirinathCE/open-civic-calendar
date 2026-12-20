@@ -1,0 +1,17 @@
+id: in-hr-ambedkar-2027
+names:
+  en: Ambedkar Jayanti and Vaisakhi
+  ta: அம்பேத்கர் பிறந்த நாள் மற்றும் வைசாகி
+category: regional
+scope:
+  - in-hr
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-04-14
+status: confirmed
+sources:
+  - url: https://csharyana.gov.in/wp-content/uploads/2026/12/Declaration-of-Holidays.pdf#page=1
+    publisher: Human Resources Department, Government of Haryana
+    retrieved_at: 2026-12-20
+    note: Schedule I, Haryana government public offices.

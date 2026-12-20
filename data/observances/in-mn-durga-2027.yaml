@@ -1,0 +1,17 @@
+id: in-mn-durga-2027
+names:
+  en: Durga Ashtami
+  ta: துர்காஷ்டமி
+category: regional
+scope:
+  - in-mn
+rule:
+  type: explicit
+  dates:
+    "2027": 2027-10-08
+status: confirmed
+sources:
+  - url: https://egazettemanipur.mn.gov.in/OPENFILE1.aspx?ID=243%2FEG%2F2026-27%2F27-10-2026+%28E.G.%29+&etype=SPECIAL
+    publisher: Government of Manipur
+    retrieved_at: 2026-12-20
+    note: Annexure I, general holidays for state offices.

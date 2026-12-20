@@ -1,0 +1,17 @@
+id: in-up-rakhi-2026
+names:
+  en: Raksha Bandhan
+  ta: ரக்ஷா பந்தன்
+category: regional
+scope:
+  - in-up
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-08-28
+status: confirmed
+sources:
+  - url: https://www.uppolice.gov.in/pdf/holiday.pdf#page=1
+    publisher: Government of Uttar Pradesh
+    retrieved_at: 2026-12-20
+    note: Secretariat gazetted holiday schedule.

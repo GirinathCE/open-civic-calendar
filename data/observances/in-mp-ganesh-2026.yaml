@@ -1,0 +1,17 @@
+id: in-mp-ganesh-2026
+names:
+  en: Ganesh Chaturthi
+  ta: விநாயகர் சதுர்த்தி
+category: regional
+scope:
+  - in-mp
+rule:
+  type: explicit
+  dates:
+    "2026": 2026-09-14
+status: confirmed
+sources:
+  - url: https://www.mpctab.mp.gov.in/holidays
+    publisher: Madhya Pradesh Commercial Tax Appellate Board
+    retrieved_at: 2026-12-20
+    note: State schedule reproduced by the Commercial Tax Appellate Board. Optional leave excluded.
