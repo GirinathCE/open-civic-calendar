@@ -1,1 +1,51 @@
-{"name":"@open-civic-calendar/sdk","type":"module","version":"0.1.0","main":"dist/index.cjs","module":"dist/index.js","types":"dist/index.d.ts","files":["dist"],"exports":{".":{"import":"./dist/index.js","require":"./dist/index.cjs"}},"scripts":{"build":"tsup src/index.ts --format esm,cjs --dts --clean"},"devDependencies":{"tsup":"^8.5.0","typescript":"~5.9.3"}}
+{
+  "name": "@girinath6228/open-civic-calendar-sdk",
+  "type": "module",
+  "version": "0.2.0",
+  "main": "dist/index.cjs",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "~5.9.3"
+  },
+  "description": "Source-cited Indian civic and RBI bank holiday calendars",
+  "license": "MIT",
+  "author": "Girinath R",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GirinathCE/open-civic-calendar.git",
+    "directory": "packages/sdk"
+  },
+  "homepage": "https://girinathce.github.io/open-civic-calendar/",
+  "keywords": [
+    "holidays",
+    "india",
+    "calendar",
+    "ics",
+    "open-data",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "sideEffects": false
+}

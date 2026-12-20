@@ -146,7 +146,7 @@ class Element {
  replaceChildren(){this.children=[]}
  click(){this.clicked=true}
 }
-const els=Object.fromEntries(['region','year','mode','region-label','list','status','heading','save'].map(id=>[id,new Element()]))
+const els=Object.fromEntries(['region','year','mode','region-label','list','status','heading','save','search','category','json-link','feed-link'].map(id=>[id,new Element()]))
 els.year.value='2027';els.mode.value='civic'
 let lastLink,blob
 runInNewContext(js,{
@@ -170,4 +170,9 @@ assert.equal(lastLink.download,'bank-mumbai.ics')
 assert(lastLink.clicked);assert(blob.size>0)
 els.mode.value='civic';els.mode.onchange()
 assert.equal(els.region.value,'in-tn');assert.equal(els.list.children.length,24)
+els.search.value='Pongal';els.search.oninput()
+assert(els.list.children.length>0&&els.list.children.length<24)
+assert(els['json-link'].href.endsWith('/2027/regions/in-tn.json'))
+els.search.value='';els.category.value='bank-holiday';els.category.onchange()
+assert.equal(els.list.children.length,1)
 console.log('Offline explorer switching and ICS download passed')

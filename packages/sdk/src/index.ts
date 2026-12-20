@@ -38,10 +38,35 @@ export async function nextHoliday(after:string,region='in',baseUrl?:string){
  }
  return null
 }
+export interface BankOfficeRecord {id:string;name:string;region:string;years:number[]}
+export interface BankSchedule {
+ year:number;office:string;name:string;region:string;timezone:string;partial:boolean;count:number
+ matrixCount:number;matrixAvailable:boolean;source:HolidaySource;holidays:HolidayRecord[]
+}
+export interface GetBankHolidaysOptions {year:number;office:string;baseUrl?:string}
+function officeId(id:string){
+ if(!/^[a-z]+(?:-[a-z]+)*$/.test(id))throw RangeError('Invalid RBI office')
+ return id
+}
+export async function listBankOffices(baseUrl?:string) {
+ return (await get<{offices:BankOfficeRecord[]}>('bank-offices',baseUrl)).offices
+}
+export async function getBankHolidays({year,office,baseUrl}:GetBankHolidaysOptions):Promise<BankSchedule>{
+ if(![2026,2027].includes(year))throw RangeError('Outside coverage')
+ const schedule=await get<BankSchedule>(year+'/banks/'+officeId(office),baseUrl)
+ if(!Array.isArray(schedule.holidays))throw Error('Missing bank holidays')
+ return schedule
+}
+export function getBankIcsUrl(office:string,baseUrl=root){
+ return baseUrl.replace(/\/+$/,'')+'/feeds/banks/'+officeId(office)+'.ics'
+}
 export class CivicCalendarClient {
  constructor(private options:CalendarClientOptions={}){}
  async getHolidays(region:string,year:number):Promise<CivicEvent[]>{
   return (await getHolidays({year,region,baseUrl:this.options.baseUrl})).map(h=>({...h,id:h.observanceId,scope:h.regions}))
  }
+ listBankOffices(){return listBankOffices(this.options.baseUrl)}
+ getBankHolidays(office:string,year:number){return getBankHolidays({office,year,baseUrl:this.options.baseUrl})}
+ getBankIcsUrl(office:string){return getBankIcsUrl(office,this.options.baseUrl)}
  getIcsUrl(region:string,_year?:number){return (this.options.baseUrl??root).replace(/\/+$/,'')+'/feeds/'+regionId(region)+'.ics'}
 }
