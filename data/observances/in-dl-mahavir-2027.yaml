@@ -1,0 +1,11 @@
+id: in-dl-mahavir-2027
+names: {"en":"Mahavir Jayanti","ta":"மகாவீர் ஜெயந்தி"}
+category: regional
+scope: [in-dl]
+rule: {"type":"explicit","dates":{"2027":"2027-04-19"}}
+status: confirmed
+sources:
+  - url: "https://gad.delhi.gov.in/sites/default/files/gad/circulars-orders/holidays_2027_gnctd_1.pdf#page=1"
+    publisher: Government of NCT of Delhi
+    retrieved_at: "2026-12-20"
+    note: "Delhi government offices, autonomous bodies and public sector undertakings."

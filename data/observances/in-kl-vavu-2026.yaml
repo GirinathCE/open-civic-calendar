@@ -1,0 +1,11 @@
+id: in-kl-vavu-2026
+names: {"en":"Karkidaka Vavu","ta":"கர்க்கடக வாவு"}
+category: regional
+scope: [in-kl]
+rule: {"type":"explicit","dates":{"2026":"2026-08-12"}}
+status: confirmed
+sources:
+  - url: "https://gad.kerala.gov.in/sites/default/files/inline-files/public-holidays-2026_1.pdf#page=2"
+    publisher: Government of Kerala
+    retrieved_at: "2026-12-20"
+    note: "Kerala Gazette, closed holidays for state offices."

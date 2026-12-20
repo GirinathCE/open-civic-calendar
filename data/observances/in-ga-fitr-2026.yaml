@@ -1,0 +1,11 @@
+id: in-ga-fitr-2026
+names: {"en":"Eid al-Fitr","ta":"ரம்ஜான்"}
+category: regional
+scope: [in-ga]
+rule: {"type":"explicit","dates":{"2026":"2026-03-21"}}
+status: expected
+sources:
+  - url: "https://www.goa.gov.in/wp-content/uploads/2025/10/List-of-Holidays-2026.pdf#page=4"
+    publisher: Government of Goa
+    retrieved_at: "2026-12-20"
+    note: "Annexure I, public holidays in Goa. Subject to moon sighting."

@@ -1,0 +1,11 @@
+id: in-kl-onam4-2026
+names: {"en":"Fourth Onam, Sree Narayana Guru Jayanti and Ayyankali Jayanti","ta":"நான்காம் ஓணம், ஸ்ரீ நாராயண குரு ஜெயந்தி மற்றும் அய்யன்காளி ஜெயந்தி"}
+category: regional
+scope: [in-kl]
+rule: {"type":"explicit","dates":{"2026":"2026-08-28"}}
+status: confirmed
+sources:
+  - url: "https://gad.kerala.gov.in/sites/default/files/inline-files/public-holidays-2026_1.pdf#page=2"
+    publisher: Government of Kerala
+    retrieved_at: "2026-12-20"
+    note: "Kerala Gazette, closed holidays for state offices."

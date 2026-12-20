@@ -25,7 +25,7 @@ function render(){
  const row=add(list,'article','')
  add(row,'time',new Date(h.date+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'}))
  const content=add(row,'div','');add(content,'h3',h.names.en);add(content,'p',h.names.ta).lang='ta'
- add(content,'span',(h.regions==='national'?'India':r.value.toUpperCase())+' · '+h.category.replaceAll('-',' '))
+ add(content,'span',(h.regions==='national'?'India':r.value.toUpperCase())+' · '+h.category.replaceAll('-',' ')+(h.status==='confirmed'?'':' · Tentative'))
  if(h.regions!=='national')add(content,'p',h.sources[0].note)
  const details=add(content,'details','');add(details,'summary','Official sources')
  for(const s of h.sources){
