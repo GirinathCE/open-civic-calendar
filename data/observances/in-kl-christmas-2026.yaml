@@ -1,0 +1,11 @@
+id: in-kl-christmas-2026
+names: {"en":"Christmas","ta":"கிறிஸ்துமஸ்"}
+category: regional
+scope: [in-kl]
+rule: {"type":"explicit","dates":{"2026":"2026-12-25"}}
+status: confirmed
+sources:
+  - url: "https://gad.kerala.gov.in/sites/default/files/inline-files/public-holidays-2026_1.pdf#page=3"
+    publisher: Government of Kerala
+    retrieved_at: "2026-12-20"
+    note: "Kerala Gazette, closed holidays for state offices."

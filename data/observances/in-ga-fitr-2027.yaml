@@ -1,0 +1,11 @@
+id: in-ga-fitr-2027
+names: {"en":"Eid al-Fitr","ta":"ரம்ஜான்"}
+category: regional
+scope: [in-ga]
+rule: {"type":"explicit","dates":{"2027":"2027-03-10"}}
+status: expected
+sources:
+  - url: "https://www.goa.gov.in/wp-content/uploads/2026/11/List-of-Holidays-for-the-year-2027.pdf#page=4"
+    publisher: Government of Goa
+    retrieved_at: "2026-12-20"
+    note: "Annexure I, public holidays in Goa. Subject to moon sighting."

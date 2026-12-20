@@ -1,0 +1,11 @@
+id: in-dl-nanak-2026
+names: {"en":"Guru Nanak Jayanti","ta":"குருநானக் ஜெயந்தி"}
+category: regional
+scope: [in-dl]
+rule: {"type":"explicit","dates":{"2026":"2026-11-24"}}
+status: confirmed
+sources:
+  - url: "https://wcd.delhi.gov.in/sites/default/files/WCD/generic_multiple_files/holidays_list_2026_under_gnctd.pdf#page=1"
+    publisher: Government of NCT of Delhi
+    retrieved_at: "2026-12-20"
+    note: "Delhi government offices."

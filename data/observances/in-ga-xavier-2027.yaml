@@ -1,0 +1,11 @@
+id: in-ga-xavier-2027
+names: {"en":"Feast of St Francis Xavier","ta":"புனித பிரான்சிஸ் சவேரியார் திருவிழா"}
+category: regional
+scope: [in-ga]
+rule: {"type":"explicit","dates":{"2027":"2027-12-03"}}
+status: confirmed
+sources:
+  - url: "https://www.goa.gov.in/wp-content/uploads/2026/11/List-of-Holidays-for-the-year-2027.pdf#page=4"
+    publisher: Government of Goa
+    retrieved_at: "2026-12-20"
+    note: "Annexure I, public holidays in Goa."

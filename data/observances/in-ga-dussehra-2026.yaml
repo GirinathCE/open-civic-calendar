@@ -1,0 +1,11 @@
+id: in-ga-dussehra-2026
+names: {"en":"Dussehra","ta":"தசரா"}
+category: regional
+scope: [in-ga]
+rule: {"type":"explicit","dates":{"2026":"2026-10-20"}}
+status: confirmed
+sources:
+  - url: "https://www.goa.gov.in/wp-content/uploads/2025/10/List-of-Holidays-2026.pdf#page=4"
+    publisher: Government of Goa
+    retrieved_at: "2026-12-20"
+    note: "Annexure I, public holidays in Goa."

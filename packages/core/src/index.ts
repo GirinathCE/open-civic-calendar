@@ -106,6 +106,7 @@ export function buildIcsCalendar(name:string,events:CalendarEvent[]){
       'DTSTART;VALUE=DATE:'+o.date.replaceAll('-',''),'DTEND;VALUE=DATE:'+end.toISOString().slice(0,10).replaceAll('-',''),
       'SUMMARY:'+escapeText(h.names.en+' / '+h.names.ta),'CATEGORIES:'+h.category,
       'DESCRIPTION:'+escapeText(h.sources.map(s=>[s.publisher,s.note,s.url].join(' ')).join('\n')),
+      o.status==='confirmed'?'STATUS:CONFIRMED':'STATUS:TENTATIVE',
       'TRANSP:TRANSPARENT','END:VEVENT')
   }
   if(!events.length)lines.push('BEGIN:VTIMEZONE','TZID:Asia/Kolkata','BEGIN:STANDARD','DTSTART:19700101T000000','TZOFFSETFROM:+0530','TZOFFSETTO:+0530','END:STANDARD','END:VTIMEZONE')

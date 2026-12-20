@@ -12,15 +12,15 @@ Counts below exclude the three inherited national dates per year. Zero means no 
 | Chhattisgarh | in-cg | 0 | 0 |
 | Chandigarh | in-ch | 1 | 0 |
 | Dadra and Nagar Haveli and Daman and Diu | in-dh | 0 | 0 |
-| Delhi | in-dl | 1 | 1 |
-| Goa | in-ga | 2 | 0 |
+| Delhi | in-dl | 15 | 15 |
+| Goa | in-ga | 15 | 15 |
 | Gujarat | in-gj | 0 | 0 |
 | Himachal Pradesh | in-hp | 0 | 0 |
 | Haryana | in-hr | 0 | 0 |
 | Jharkhand | in-jh | 1 | 0 |
 | Jammu and Kashmir | in-jk | 0 | 0 |
 | Karnataka | in-ka | 0 | 0 |
-| Kerala | in-kl | 3 | 0 |
+| Kerala | in-kl | 19 | 0 |
 | Ladakh | in-la | 0 | 0 |
 | Lakshadweep | in-ld | 0 | 0 |
 | Maharashtra | in-mh | 1 | 0 |
@@ -41,3 +41,5 @@ Counts below exclude the three inherited national dates per year. Zero means no 
 | Uttar Pradesh | in-up | 0 | 0 |
 | West Bengal | in-wb | 2 | 0 |
 | India | in | 0 | 0 |
+
+Goa counts use Annexure I public holidays. Delhi counts use the principal government schedule. Kerala uses the closed holiday table. Restricted and optional holidays are excluded from these additions. Moon-dependent entries are marked expected until confirmed. Consult amendments before making plans.
