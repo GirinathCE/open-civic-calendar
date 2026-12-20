@@ -17,7 +17,7 @@ const OBSERVANCES_DIR = path.join(ROOT, "data", "observances");
 const OUT_DIR = path.join(ROOT, "dist", "site", "api", "v1");
 
 const YEARS = [2026, 2027];
-const DATA_VERSION = "0.1.0";
+const DATA_VERSION = "0.2.0";
 
 function readYamlDir<T>(dir: string, parseFn: (data: unknown) => T): T[] {
   if (!fs.existsSync(dir)) return [];

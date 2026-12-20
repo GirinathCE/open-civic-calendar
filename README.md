@@ -1,10 +1,34 @@
-# Open Civic Calendar • India edition
+# Open Civic Calendar · India
 
-Open Civic Calendar provides source-cited Indian holiday records as static JSON, calendar feeds and a TypeScript SDK. Maintained by Girinath R.
+[Live calendar](https://girinathce.github.io/open-civic-calendar/) · [JSON API metadata](https://girinathce.github.io/open-civic-calendar/api/v1/meta.json) · [npm SDK](https://www.npmjs.com/package/@girinath6228/open-civic-calendar-sdk) · [Coverage](COVERAGE.md)
 
-## Start on Windows
+A free, source-cited, static civic holiday API and calendar project for India, maintained by Girinath R. Designed for developers who need traceable holiday data for scheduling and calendars. Covers all 28 states and eight union territories as region choices, plus RBI regional bank offices, with partial verified schedules for 2026 and 2027.
 
-Extract the archive. Open dist/site/index.html directly for the offline explorer, or run the following in PowerShell from the folder containing package.json. Use Node 22 and pnpm 9.15.0.
+- English and Tamil names with cited official notices.
+- Static JSON and all-day ICS feeds.
+- Zero-runtime-dependency TypeScript SDK.
+- Schema validation, CI and GitHub Pages deployment.
+
+## Use the SDK
+
+The existing published SDK is version 0.1.2. Version 0.2.0 is prepared in this repository and adds the RBI bank helpers; install 0.2.0 after publication.
+
+```sh
+npm install @girinath6228/open-civic-calendar-sdk
+```
+
+```ts
+import { CivicCalendarClient } from '@girinath6228/open-civic-calendar-sdk'
+const client = new CivicCalendarClient()
+const dates = await client.getHolidays('in-tn', 2027)
+console.log(dates)
+```
+
+See the [SDK package guide](packages/sdk/README.md) for the 0.2.0 functions and bank examples.
+
+## Build locally
+
+Install Node.js 22 and pnpm 9.15.0. From a clean checkout in PowerShell:
 
 ```powershell
 pnpm.cmd install --frozen-lockfile
@@ -12,7 +36,7 @@ if ($LASTEXITCODE -eq 0) { pnpm.cmd build }
 if ($LASTEXITCODE -eq 0) { Start-Process .\dist\site\index.html }
 ```
 
-The build runs validation, strict type checks, Vitest, JSON generation, ICS generation, offline HTML assembly, SDK bundling and artifact checks. Build the API before the feeds. Start releases from a clean checkout to avoid stale files. Generated folders are excluded from Git.
+The build validates data, checks types, runs unit tests, builds JSON and calendar feeds, assembles the offline explorer, bundles the SDK and checks generated artifacts. The website is deployed from main by GitHub Actions.
 
 ## Coverage and interpretation
 
@@ -57,3 +81,7 @@ Use a new data/observances/<id>.yaml following a nearby record. Cite the exact o
 ## Deployment
 
 Prepare a review branch from GirinathCE/open-civic-calendar, reconcile files and review changes before merging. Preserve the existing license and project governance. Enable GitHub Actions in Pages settings. The included workflow checks pull requests and deploys main only. No npm publishing or automatic commits are configured.
+
+## License
+
+Original project software and documentation use [MIT](LICENSE), consistent with the published SDK. Official source documents are governed by their own terms.

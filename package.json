@@ -9,7 +9,7 @@
     "test": "vitest run",
     "build:api": "node --import tsx scripts/build-api.ts",
     "build:feeds": "node --import tsx scripts/build-feeds.ts && node scripts/site.mjs",
-    "build:sdk": "pnpm --filter @open-civic-calendar/sdk build",
+    "build:sdk": "pnpm --filter @girinath6228/open-civic-calendar-sdk build",
     "build": "pnpm validate && pnpm typecheck && pnpm test && pnpm build:api && pnpm build:feeds && pnpm build:sdk && node scripts/check.mjs"
   },
   "dependencies": {

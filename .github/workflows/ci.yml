@@ -17,7 +17,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: pnpm install --no-frozen-lockfile
+      - run: pnpm install --frozen-lockfile
       - run: pnpm validate
+      - run: pnpm typecheck
       - run: pnpm test
-      - run: pnpm --filter @open-civic-calendar/sdk build
+      - run: pnpm --filter @girinath6228/open-civic-calendar-sdk build
